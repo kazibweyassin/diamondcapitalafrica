@@ -29,8 +29,8 @@ export default function NetworkPromo() {
               Institutional Gold Network
             </h2>
             <p className="mb-6 text-sm leading-relaxed text-white/80 sm:mb-8 sm:text-base">
-              Suppliers apply free. Institutional buyers request access to
-              buy gold from Diamond Capital Africa.
+              Institutional buyers request access to buy assay-verified gold
+              from Diamond Capital Africa. There is no membership fee.
             </p>
 
             <ul className="mb-6 space-y-3 sm:mb-8">
@@ -62,16 +62,10 @@ export default function NetworkPromo() {
                 Buyer sign in
               </Link>
               <Link
-                href="/network/apply"
+                href="/contact?subject=Buy%20Gold"
                 className="inline-flex min-h-11 items-center gap-2 rounded border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"
               >
-                Supplier sign up
-              </Link>
-              <Link
-                href="/network/supplier/login"
-                className="inline-flex min-h-11 items-center gap-2 rounded border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10"
-              >
-                Supplier sign in
+                Buy gold
               </Link>
             </div>
           </div>

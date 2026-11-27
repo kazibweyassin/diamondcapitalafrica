@@ -59,10 +59,10 @@ export default function Header() {
                 Sign up or sign in
               </Link>
               <Link
-                href="/contact?subject=Gold%20Buying%20Enquiry"
+                href="/contact?subject=Buy%20Gold"
                 className="hidden rounded bg-gold px-4 py-2 text-sm font-semibold text-primary transition hover:bg-gold-light md:block"
               >
-                Get a Quote
+                Buy gold
               </Link>
               <button
                 type="button"
@@ -167,11 +167,11 @@ export default function Header() {
               </li>
               <li className="px-0 py-4">
                 <Link
-                  href="/contact?subject=Gold%20Buying%20Enquiry"
+                  href="/contact?subject=Buy%20Gold"
                   className="flex min-h-11 items-center justify-center rounded bg-gold px-4 py-3 text-sm font-semibold text-primary transition hover:bg-gold-light"
                   onClick={() => setMobileOpen(false)}
                 >
-                  Get a Quote
+                  Buy gold
                 </Link>
               </li>
             </ul>

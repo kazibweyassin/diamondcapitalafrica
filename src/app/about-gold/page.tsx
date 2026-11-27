@@ -131,9 +131,8 @@ export default function AboutGoldPage() {
             Trade gold with {company.shortName}
           </h2>
           <p className="mb-6 max-w-2xl text-white/80">
-            From fair-price buying and export coordination to certified assay and
-            licensed export. We connect Africa&apos;s formal gold economy to
-            global markets.
+            Buy assay-verified fine gold from Kampala. Delivery is FOB Kampala
+            or CIF Dubai, and the price is on request.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link

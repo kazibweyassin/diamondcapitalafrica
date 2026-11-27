@@ -8,7 +8,7 @@ import NationalCoverage from "@/components/NationalCoverage";
 export const metadata = pageMetadata({
   title: "Operations | Processing Platform & Collection Centres",
   description:
-    "Diamond Capital Africa operations: collection centres in Kampala and Arua, proposed gold refinery and assay laboratory under development, and responsible supply-chain coordination.",
+    "Diamond Capital Africa operations in Kampala and Arua: receiving, assay documentation, vaulting, and export for buyers on FOB Kampala or CIF Dubai.",
   path: "/operations",
   image: images.pageHero.operations,
 });
@@ -31,8 +31,8 @@ export default function OperationsPage() {
             Our Operations
           </h1>
           <p className="mt-2 max-w-xl text-white/80">
-            From collection centres to a proposed modern processing platform and
-            international export coordination.
+            Receiving, assay documentation, and vaulting in Kampala and Arua,
+            then export for buyers on FOB Kampala or CIF Dubai.
           </p>
         </div>
       </section>

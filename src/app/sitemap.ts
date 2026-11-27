@@ -64,7 +64,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       (guide as { updated?: string }).updated ?? guide.date,
     ),
     changeFrequency: "monthly",
-    priority: guide.slug === "gold-bullion-scams-africa" ? 0.8 : 0.7,
+    priority:
+      guide.slug === "gold-bullion-scams-africa" ||
+      guide.slug === "buy-gold-export-and-transport"
+        ? 0.8
+        : 0.7,
   }));
 
   const latestGuideDate = buyerGuides

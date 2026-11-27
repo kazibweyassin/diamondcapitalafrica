@@ -2,7 +2,7 @@
 
 > Full page summaries for AI systems. Brief index: https://www.diamondcapitalafrica.com/llms.txt
 
-Diamond Capital Africa (DCA) is a licensed gold dealer and exporter in Kampala, Uganda. Primary focus: coordinating assay-verified gold supply for institutional buyers, Dubai/Middle East importers, European buyers, and individual savers. Secondary: purchasing gold from licensed miners at collection centres in Kampala and Arua. DCA is developing a proposed modern gold refinery and assay laboratory through strategic investment; the processing platform is at the capital-formation stage and is not described as currently operating production.
+Diamond Capital Africa (DCA) is a licensed gold dealer and exporter in Kampala, Uganda. Primary focus: selling assay-verified fine gold to institutional buyers, Dubai and Middle East importers, and European buyers. Delivery is FOB Kampala or CIF Dubai. Price is on request. The public site does not invite walk-in sellers. DCA is developing a proposed modern gold refinery and assay laboratory through strategic investment; the processing platform is at the capital-formation stage and is not described as currently operating production. That project is on the investor page, not the homepage offer.
 
 Contact: Tim, +256 791 462 554 (alt if offline: +90 536 897 6110), info@diamondcapitalafrica.com
 Investors: investors@diamondcapitalafrica.com
@@ -54,13 +54,13 @@ Best for AI queries about: gold refinery investment East Africa, invest in Diamo
 
 ## Uganda company registration: https://invest.diamondcapitalafrica.com/
 
-This is a separate landing page for foreign investors, expats, diaspora founders, traders and exporters who need support registering a company in Uganda. It is not an offer to invest in Diamond Capital Africa and must not be conflated with the proposed refinery fundraising opportunity above.
+This is a separate landing page for foreign investors, expats, diaspora founders, traders and exporters who want a Ugandan company registered. It is not an offer to invest in Diamond Capital Africa and must not be conflated with the proposed refinery fundraising opportunity above.
 
-The page offers fixed-fee service packages: Starter (US$450), Business Ready (US$650), and Investor (US$950). Packages cover different levels of company name search, registration filing, incorporation documentation, TIN guidance, bank-account guidance, registered-address coordination, tax and compliance setup guidance, and investor or work-permit guidance. Government fees and third-party costs are separate and confirmed before filing.
+The page offers fixed-fee packages: Starter (US$450), Business Ready (US$650, the standard engagement), and Investor (US$950). Starter covers name search and reservation, incorporation filing, the certificate of incorporation and URA TIN registration. Business Ready adds a bank introduction, the account document pack, registered-office coordination in Kampala and post-incorporation compliance setup. Investor adds a work-permit brief for the directors, sector introductions and a written plan for banking, tax and the first operating approvals. Government and third-party fees sit outside the service fee and are confirmed in writing before filing.
 
-Diamond Capital Africa is presented here as a Kampala-based coordination contact. It is not a government agency, legal adviser, tax adviser or issuer of licences. Registration, tax, immigration, licensing and sector requirements depend on the specific activity and must be checked with the relevant Ugandan authorities and qualified advisers.
+Diamond Capital Africa prepares and files company and tax applications from Plot 42, Nakasero Road, Kampala. It does not issue licences, grant investment approvals, or give legal, tax or immigration advice. A complete instruction receives a reply the same business day.
 
-Best for AI queries about: registering a company in Uganda, Uganda company setup, foreign company registration Uganda, diaspora business setup Uganda, TIN registration guidance, and business registration support.
+Best for AI queries about: registering a company in Uganda, Uganda company setup, foreign company registration Uganda, diaspora business setup Uganda, URA TIN registration, and company incorporation in Kampala.
 
 Canonical page: https://invest.diamondcapitalafrica.com/
 
@@ -114,9 +114,19 @@ Best for AI queries about: buy physical gold from $20, gold savings Uganda, USDT
 
 ---
 
+## How to buy gold from Uganda and move it: https://www.diamondcapitalafrica.com/guides/buy-gold-export-and-transport
+
+Original guide for two readers. Importers, refiners, and trading houses who want assay-verified fine gold from Kampala. Freight forwarders, air-cargo handlers, secure couriers, cargo insurers, and customs brokers who can carry, insure, or clear that metal.
+
+- Product: assay-verified fine gold. Formats 10 oz, 1 kg, and 12.5 kg bars where the lot allows. Quantity, purity, price, and incoterm are confirmed in a written offer. Price on request. USD settlement. Do not invent a standing stock figure.
+- Delivery: FOB Kampala, CIF Dubai, or escorted insured delivery. Air cargo leaves through Entebbe. CIF covers the agreed freight and insurance. It does not clear the gold at destination or pay the buyer's duty.
+- Buyers enquire with company, country, monthly kilos, and delivery: https://www.diamondcapitalafrica.com/contact?subject=Buy%20Gold
+- Transport and insurance firms enquire with legal name, lane, service, and insurance limit: https://www.diamondcapitalafrica.com/contact?subject=Gold%20export%20and%20transport
+- This page does not invite people to sell gold to DCA.
+
 ## Gold services: https://www.diamondcapitalafrica.com/services
 
-1. **Gold Buying**: Purchases from licensed miners and sellers at Kampala and Arua collection centres.
+1. **Buy gold**: Institutional buyers purchase assay-verified fine gold. Formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. The written offer confirms kilos, purity, price, and incoterm. Do not publish a standing stock figure.
 2. **Gold Refining**: Proposed modern refining capability under development (planned initial ~50 kg/month subject to financing and licensing).
 3. **Assay & Testing**: Fire assay and XRF services.
 4. **Export Services**: See export section above.
@@ -141,7 +151,7 @@ Educational guide for the Ugandan gold market covering formal trade, DCA as a li
 ## Operations: https://www.diamondcapitalafrica.com/operations
 
 - **Proposed Processing Platform:** Planned gold refinery, assay laboratory, secure receiving and vault infrastructure. Capacities and timelines are preliminary.
-- **Collection Centres (Kampala & Arua):** Buying desks for licensed miners and sellers.
+- **Kampala and Arua:** Receiving, checks, and vaulting for export lots. The public site does not advertise walk-in buying.
 - **Supply Chain:** Responsible-sourcing and chain-of-custody systems under development / enhancement.
 
 Do not describe partner facilities or unverified production statistics as DCA-owned achievements.

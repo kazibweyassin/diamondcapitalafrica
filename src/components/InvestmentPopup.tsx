@@ -14,7 +14,6 @@ import { X } from "lucide-react";
 import { investmentOverviewPdf } from "@/data/investment";
 import { trackEvent } from "@/lib/analytics";
 import {
-  isContactFormSuccessSession,
   isInvestmentPopupDismissed,
   markInvestmentPopupShownThisSession,
   setInvestmentPopupDismissed,
@@ -35,9 +34,16 @@ function useIsClient() {
 }
 
 function isExcludedPath(pathname: string): boolean {
+  if (pathname === "/" || pathname === "") return true;
+  if (pathname.startsWith("/services")) return true;
+  if (pathname.startsWith("/how-to-buy")) return true;
+  if (pathname.startsWith("/contact")) return true;
+  if (pathname.startsWith("/network")) return true;
+  if (pathname.startsWith("/gold-in-uganda")) return true;
+  if (pathname.startsWith("/guides")) return true;
+  if (pathname.startsWith("/about-gold")) return true;
   if (pathname === "/investors/investment-opportunity") return true;
   if (pathname.startsWith("/legal")) return true;
-  if (pathname === "/contact" && isContactFormSuccessSession()) return true;
   return false;
 }
 

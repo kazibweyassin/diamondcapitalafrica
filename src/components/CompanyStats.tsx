@@ -19,11 +19,8 @@ export default function CompanyStats() {
             The world of {company.name}
           </h2>
           <p className="mb-4 text-sm leading-relaxed text-muted sm:mb-6 sm:text-base">
-            {company.name} is a licensed gold dealer and exporter across East
-            and Central Africa, operating collection centres and coordinating
-            institutional supply. We are developing a proposed modern refinery
-            and assay laboratory through strategic partnerships, combining
-            regional expertise with international standards.
+            {company.name} sells assay-verified fine gold from Kampala.
+            Delivery is FOB Kampala or CIF Dubai. The price is on request.
           </p>
           <div className="flex flex-wrap gap-4">
             <Link
@@ -34,10 +31,10 @@ export default function CompanyStats() {
               <ArrowRight size={14} />
             </Link>
             <Link
-              href="/operations"
+              href="/how-to-buy"
               className="inline-flex items-center gap-1 text-sm font-semibold text-gold-dark transition hover:text-gold"
             >
-              Our operations
+              How to buy
               <ArrowRight size={14} />
             </Link>
             <Link

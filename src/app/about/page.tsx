@@ -139,14 +139,14 @@ export default function AboutPage() {
                 Gold dealing
               </h3>
               <p className="text-sm leading-relaxed text-muted">
-                We coordinate verified gold buying and institutional supply
-                with assay documentation and agreed transaction terms.
+                Institutional buyers purchase assay-verified fine gold, with
+                the quantity, purity, price, and incoterm in a written offer.
               </p>
               <a
                 href="/services#buying"
                 className="mt-4 inline-block text-sm font-semibold text-gold-dark hover:text-gold"
               >
-                Gold buying services
+                Buy gold
               </a>
             </div>
             <div className="rounded-lg border border-border p-6">

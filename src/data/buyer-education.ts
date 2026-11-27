@@ -95,6 +95,114 @@ export interface BuyerGuide {
 
 export const buyerGuides: BuyerGuide[] = [
   {
+    slug: "buy-gold-export-and-transport",
+    title: "How to buy gold from Uganda and move it",
+    description:
+      "For importers who want assay-verified gold from Kampala, and for freight, insurance, and secure-transport firms that can carry it. What the written offer includes, how FOB Kampala and CIF Dubai work, and what to send in the first message.",
+    date: "2026-11-27",
+    keywords: [
+      "buy gold Uganda",
+      "gold export Uganda",
+      "gold transport Kampala",
+      "secure gold shipment Uganda",
+      "FOB Kampala gold",
+      "CIF Dubai gold freight",
+      "Entebbe gold export",
+      "wholesale gold bars Uganda",
+    ],
+    sections: [
+      {
+        heading: "Who should read this",
+        paragraphs: [
+          "This guide is for buyers, for clients who already hold gold and need it moved, and for firms that carry, insure, or clear high-value cargo. A refiner, an importer, a trading house, or a company with metal of its own can ask for a shipment. You do not have to buy the gold from Diamond Capital Africa first.",
+          "Send a buying enquiry if you want metal. Send a shipping enquiry if you want a lot moved. Send a transport enquiry if your company already operates a lane and wants the freight job. If you are offering gold for sale, this page is not the intake.",
+        ],
+      },
+      {
+        heading: "What a buyer can request",
+        paragraphs: [
+          "Diamond Capital Africa sells assay-verified fine gold from Kampala. Typical formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. The written offer states the kilos available for that lot, the purity, the price, and the incoterm. Settlement is in US dollars. The price is quoted on request against the spot price. It is not a standing online catalogue, and it is not a discount below the market with freight thrown in.",
+          "A useful first message names the company, the country, the monthly kilos, and the delivery: FOB Kampala, CIF Dubai, or escorted insured delivery. With those four facts, DCA can say whether a lot fits and can put the commercial terms in writing before anyone travels or pays.",
+        ],
+        cta: {
+          label: "Request a written gold offer",
+          href: "/contact?subject=Buy%20Gold",
+        },
+      },
+      {
+        heading: "How the purchase is agreed",
+        paragraphs: [
+          "The sequence is short. You enquire. DCA replies with a written offer for a specific lot. You complete KYC suited to the size of the order. Both sides sign. The assay certificate travels with that lot. Export clearance and customs documents are prepared where the shipment requires them. The metal is handed over on the incoterm in the contract.",
+          "The contract is with Diamond Capital Africa, Plot 42, Nakasero Road, Kampala. The commercial contact is Tim. Payment instructions belong to that company and are confirmed in the contract, not in a later WhatsApp message from a new number.",
+        ],
+      },
+      {
+        heading: "Three ways the gold can move",
+        paragraphs: [
+          "FOB Kampala suits a buyer who already has a forwarder, an insurer, and a vault or refinery at the other end. DCA hands the lot over at the agreed Kampala point. From that point the buyer arranges collection, export uplift, insurance, and the flight. The contract names the exact place, the documents that must be present, and the moment risk and cost pass.",
+          "CIF Dubai suits a Middle East importer or a re-export desk that wants DCA to arrange the freight and the insurance to an agreed Dubai point. CIF covers that agreed freight and insurance. It does not clear the gold into the UAE, and it does not pay the buyer's duty, VAT, or destination handling. Those stay with the buyer unless the contract says otherwise.",
+          "Escorted insured delivery is for an agreed international destination where the buyer wants the route, the escort, and the insurance named in the contract. Air cargo from Uganda leaves through Entebbe. The offer names the destination, the insured value, and who books the carrier.",
+        ],
+      },
+      {
+        heading: "What has to be on the file before shipment",
+        paragraphs: [
+          "A serious shipment file has five things. The sale contract, with quantity, purity, price, currency, and incoterm. The assay for that lot, matched to the bar or lot identifiers. The export and customs papers the route requires, including Bank of Uganda clearance where it applies. The insurance placement: who buys it, what value it covers, and where cover starts and stops. The carrier instruction: who collects, from which address, to which flight or handover.",
+          "Weight, purity, and serial or lot marks are checked against the offer before release. A photograph of a certificate is not the file. The buyer, the bank, and the carrier should each be able to match the same identifiers.",
+        ],
+      },
+      {
+        heading: "For firms that export, insure, or carry gold",
+        paragraphs: [
+          "Diamond Capital Africa buys the freight, the insurance, and the secure handling it needs for live buyer shipments. A useful introduction comes from a company that already operates the lane. Name the legal entity, the licences you hold, and the route you can actually run: Kampala or Entebbe to Dubai, Kampala or Entebbe to Europe, or secure movement inside Uganda from vault to aircraft.",
+          "Say whether you handle high-value cargo, whether you can offer vault-to-aircraft or escorted uplift, and whether you can place all-risk cargo insurance on gold. Give a named operations contact, a company email, and the insurance limit you can discuss. DCA will reply when a buyer shipment fits that lane. The freight contract is separate from the metal sale. A carrier is not asked to advance the price of the gold.",
+          "Capacity, a current licence, and a lane you have flown or trucked before are what matter. A general offer to \"help with gold\" and a personal mobile number is not enough to put a shipment on.",
+        ],
+        cta: {
+          label: "Offer export or transport capacity",
+          href: "/contact?subject=Gold%20export%20and%20transport",
+        },
+      },
+      {
+        heading: "What to send in the first message",
+        paragraphs: [
+          "Buyers: company name, country, monthly kilos, and FOB Kampala, CIF Dubai, or escorted insured delivery. Add the bar size you prefer if you have one, and the month you want the first lot. Leave passport copies, proof-of-funds files, and bank instruments out of the first email. Those come after the offer is scoped.",
+          "Transport and insurance firms: legal name, country, the lane, the service (freight, escort, insurance, or customs), and a direct operations email. State the largest insured value you can discuss. Do not attach a rate card for a shipment that has no destination yet. A lane and a limit are enough for the first reply.",
+        ],
+      },
+      {
+        heading: "Offers that waste the week",
+        paragraphs: [
+          "A price far under the spot price, with CIF, insurance, and export tax supposedly included, is not a workable export. Freight, security, and insurance are real costs. They appear in the offer. They are not absorbed so that the metal can look cheap.",
+          "Pause if someone asks the buyer to pay a travel ticket, a registration fee, or a release charge to a personal account. Pause if a forwarder cannot name the carrier, the handover address, or the insurer. Pause if bank details change in a chat message after the contract was signed. Diamond Capital Africa confirms payment instructions in the contract and through the published company contacts.",
+        ],
+      },
+    ],
+    resources: [
+      {
+        label: "ICC Incoterms rules",
+        href: "https://iccwbo.org/business-solutions/incoterms-rules/",
+      },
+      {
+        label: "OECD Due Diligence Guidance for Responsible Mineral Supply Chains",
+        href: "https://www.oecd.org/en/publications/2016/04/oecd-due-diligence-guidance-for-responsible-supply-chains-of-minerals-from-conflict-affected-and-high-risk-areas_g1g65996.html",
+      },
+    ],
+    ctaNote:
+      "Buyers receive a written offer with quantity, purity, price, and incoterm. Freight, insurance, and secure-transport firms can introduce a lane they already operate. Diamond Capital Africa is a licensed gold dealer and exporter at Plot 42, Nakasero Road, Kampala.",
+    cta: {
+      label: "Buy gold",
+      href: "/contact?subject=Buy%20Gold",
+    },
+    secondaryCtas: [
+      {
+        label: "Offer export or transport capacity",
+        href: "/contact?subject=Gold%20export%20and%20transport",
+        note: "For freight forwarders, insurers, secure carriers, and customs brokers. Name your lane and your insurance limit.",
+      },
+    ],
+  },
+  {
     slug: "cif-dubai-real-vs-scam",
     title: "Real CIF Dubai gold export vs CIF scams",
     description:
@@ -167,7 +275,6 @@ export const buyerGuides: BuyerGuide[] = [
         heading: "Who should buy this way",
         paragraphs: [
           "Institutional importers, Middle East and European traders, family offices, and professional bullion buyers who need documentation and chain of custody.",
-          "Artisanal sellers who want to sell doré to us use the Kampala or Arua collection centres. Licensed suppliers with larger lots can offer metal to DCA for purchase. That is a different process from buying refined bars.",
         ],
       },
       {
@@ -403,7 +510,7 @@ export const buyerGuides: BuyerGuide[] = [
         ],
         cta: {
           label: "Enquire about buying from DCA",
-          href: "/contact?subject=Gold%20Buying%20Enquiry",
+          href: "/contact?subject=Buy%20Gold",
         },
       },
     ],
@@ -734,7 +841,7 @@ export const buyerGuides: BuyerGuide[] = [
       "The right testing process depends on the product and transaction value. Agree the assay and inspection process before funds move.",
     cta: {
       label: "Discuss an assay-backed purchase",
-      href: "/contact?subject=Gold%20Buying%20Enquiry",
+      href: "/contact?subject=Buy%20Gold",
     },
   },
   {

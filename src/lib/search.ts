@@ -19,8 +19,22 @@ const staticPages: SearchResult[] = [
     title: "Gold in Uganda",
     href: "/gold-in-uganda",
     excerpt:
-      "Where to buy gold in Uganda: licensed dealer, export coordination, and proposed processing platform.",
+      "Where to buy gold in Uganda: licensed dealer, FOB Kampala, and CIF Dubai.",
     category: "About",
+  },
+  {
+    title: "How to buy gold from Uganda and move it",
+    href: "/guides/buy-gold-export-and-transport",
+    excerpt:
+      "For gold buyers and for freight, insurance, and secure-transport firms. FOB Kampala, CIF Dubai, and what the shipment file must contain.",
+    category: "Guides",
+  },
+  {
+    title: "Secure gold shipping",
+    href: "/services#shipping",
+    excerpt:
+      "Insured gold shipping for any client. Metal you already hold, or metal bought from Diamond Capital Africa. FOB Kampala, CIF Dubai, or escorted delivery.",
+    category: "Services",
   },
   {
     title: "Buy Gold Bars",
@@ -47,7 +61,7 @@ const staticPages: SearchResult[] = [
     title: "Institutional Gold Network",
     href: "/network",
     excerpt:
-      "Sign up or sign in as a buyer or a supplier. Diamond Capital Africa buys the gold and sells the gold.",
+      "Buy assay-verified gold from Diamond Capital Africa. Buyer sign up and sign in. No membership fee.",
     category: "Network",
   },
   {
@@ -65,23 +79,10 @@ const staticPages: SearchResult[] = [
     category: "Network",
   },
   {
-    title: "Supplier sign up",
-    href: "/network/apply",
-    excerpt:
-      "Supplier sign up to offer gold to Diamond Capital Africa.",
-    category: "Network",
-  },
-  {
-    title: "Supplier sign in",
-    href: "/network/supplier/login",
-    excerpt:
-      "Supplier sign in. Verified suppliers submit a gold lot to Diamond Capital Africa.",
-    category: "Network",
-  },
-  {
     title: "Our Services",
     href: "/services",
-    excerpt: "Gold buying, planned refining, assay testing, and export services.",
+    excerpt:
+      "Buy assay-verified fine gold. FOB Kampala, CIF Dubai, assay, and export.",
     category: "Services",
   },
   {

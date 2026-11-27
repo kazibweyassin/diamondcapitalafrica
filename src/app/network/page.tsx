@@ -9,15 +9,15 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Institutional Gold Network",
   description:
-    "Sign up or sign in as a buyer or a supplier. Diamond Capital Africa buys verified gold and sells it to institutional buyers.",
+    "Buy assay-verified gold from Diamond Capital Africa. Sign up for a buyer account. There is no membership fee.",
   path: "/network",
   image: images.pageHero.operations,
   keywords: [
-    "sell gold Uganda",
     "buy gold from Uganda dealer",
+    "FOB Kampala gold",
+    "CIF Dubai gold",
     "licensed gold dealer Kampala",
     "institutional gold buyer",
-    "supplier sign in",
     "buyer sign in",
   ],
 });
@@ -45,14 +45,14 @@ export default function NetworkPage() {
             Licensed dealer
           </p>
           <h1 className="max-w-3xl text-2xl font-bold leading-tight text-white sm:text-3xl md:text-4xl">
-            We buy the gold. We sell the gold.
+            Buy gold from {company.shortName}
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-base">
-            {company.name} verifies metal, purchases it, and sells it to
-            institutional buyers.
+            {company.name} sells assay-verified fine gold. The contract, assay,
+            and export are with DCA.
           </p>
 
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="mt-8 max-w-xl">
             <article className="rounded-lg bg-white p-5 text-primary shadow-lg md:p-6">
               <h2 className="text-xl font-bold">Buyers</h2>
               <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -72,27 +72,11 @@ export default function NetworkPage() {
                 >
                   Sign in
                 </Link>
-              </div>
-            </article>
-
-            <article className="rounded-lg bg-white p-5 text-primary shadow-lg md:p-6">
-              <h2 className="text-xl font-bold">Suppliers</h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Sign up to offer gold to DCA. We verify your license and the
-                metal, then email a password.
-              </p>
-              <div className="mt-5 flex flex-col gap-3 sm:flex-row">
                 <Link
-                  href="/network/apply"
-                  className={`${actionButton} bg-gold text-primary hover:bg-gold-light`}
-                >
-                  Sign up
-                </Link>
-                <Link
-                  href="/network/supplier/login"
+                  href="/contact?subject=Buy%20Gold"
                   className={`${actionButton} border border-primary/25 text-primary hover:border-gold hover:text-gold-dark`}
                 >
-                  Sign in
+                  Buy gold
                 </Link>
               </div>
             </article>

@@ -34,14 +34,14 @@ export const buyerTypes = [
 
 export const networkPillars = [
   {
-    title: "We buy the gold",
+    title: "You buy from DCA",
     description:
-      "Suppliers sell to Diamond Capital Africa. We verify the license and the metal before we purchase.",
+      "The contract, assay, and export are with Diamond Capital Africa.",
   },
   {
-    title: "We sell the gold",
+    title: "Written offer first",
     description:
-      "Institutional buyers purchase from DCA. Assay, export, and settlement stay on our contract.",
+      "Send your company, country, monthly kilos, and FOB Kampala or CIF Dubai. We reply with quantity, purity, and price.",
   },
 ] as const;
 

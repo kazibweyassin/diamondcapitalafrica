@@ -3,9 +3,9 @@ import { images } from "./images";
 export const company = {
   name: "Diamond Capital Africa",
   shortName: "Diamond Capital",
-  tagline: "Premium gold supply across East & Central Africa",
+  tagline: "Assay-verified gold. FOB Kampala and CIF Dubai.",
   description:
-    "Licensed gold dealer and exporter based in Kampala, Uganda. Diamond Capital Africa is developing an integrated precious-metals processing platform through strategic partnerships, including a planned gold refinery and assay laboratory. OECD-aligned responsible sourcing across East and Central Africa.",
+    "Licensed gold dealer and exporter in Kampala, Uganda. Diamond Capital Africa sells assay-verified fine gold to institutional buyers, with FOB Kampala or CIF Dubai delivery. Price on request.",
   purpose:
     "Our purpose is to advance Africa's formal gold economy with integrity—connecting verified upstream production to institutional markets while developing modern processing infrastructure.",
   contactName: "Tim",
@@ -18,9 +18,9 @@ export const company = {
   phoneAlt: "+90 536 897 6110",
   phoneAltTel: "+905368976110",
   whatsappUrl:
-    "https://wa.me/256791462554?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20gold%20services.",
+    "https://wa.me/256791462554?text=Hello%2C%20I%20want%20to%20buy%20gold.%20My%20company%2C%20country%2C%20monthly%20kilos%2C%20and%20delivery%20(FOB%20Kampala%20or%20CIF%20Dubai)%3A",
   whatsappUrlAlt:
-    "https://wa.me/905368976110?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20gold%20services.",
+    "https://wa.me/905368976110?text=Hello%2C%20I%20want%20to%20buy%20gold.%20My%20company%2C%20country%2C%20monthly%20kilos%2C%20and%20delivery%20(FOB%20Kampala%20or%20CIF%20Dubai)%3A",
   address: "Plot 42, Nakasero Road, Kampala, Uganda",
   founded: 2012,
 };
@@ -48,15 +48,15 @@ export const socialLinks = [
 export const companyFacts = {
   legalName: "Diamond Capital Africa",
   businessType:
-    "Licensed gold dealer and exporter developing a planned refining and assay platform",
+    "Licensed gold dealer and exporter of assay-verified fine gold",
   headquarters: "Plot 42, Nakasero Road, Kampala, Uganda",
   region: "Nakasero, Kampala",
   purityStandard: "Assay-verified fine gold (target institutional standard)",
   primaryActivities: [
-    "Gold dealing and institutional buyer coordination",
-    "Export facilitation for verified counterparties (FOB Kampala, CIF Dubai where agreed)",
-    "Developing a proposed gold refinery and modern assay laboratory",
-    "Working with mining, refining, logistics and trading stakeholders",
+    "Sale of assay-verified fine gold to institutional buyers",
+    "FOB Kampala and CIF Dubai delivery, where agreed",
+    "Assay documentation and export clearance for the buyer",
+    "Written offers with quantity, purity, price, and incoterm",
   ],
   contactPerson: "Tim",
   phone: company.phone,
@@ -111,11 +111,10 @@ export const navItems = [
     label: "Services",
     href: "/services",
     children: [
+      { label: "Buy gold", href: "/contact?subject=Buy%20Gold" },
       { label: "How to Buy Gold", href: "/how-to-buy" },
+      { label: "Secure gold shipping", href: "/services#shipping" },
       { label: "Export Services", href: "/services#export" },
-      { label: "Sell Gold to DCA", href: "/services#buying" },
-      { label: "Sell larger lots", href: "/network/apply" },
-      { label: "Gold Refining", href: "/services#refining" },
       { label: "Assay & Testing", href: "/services#assay" },
       { label: "Supplier Due Diligence for Buyers", href: "/services#buyer-due-diligence" },
       { label: "Buyer Guides", href: "/guides" },
@@ -165,8 +164,6 @@ export const navItems = [
     children: [
       { label: "Buyer sign up", href: "/network/access" },
       { label: "Buyer sign in", href: "/network/login" },
-      { label: "Supplier sign up", href: "/network/apply" },
-      { label: "Supplier sign in", href: "/network/supplier/login" },
     ],
   },
   { label: "Contact", href: "/contact" },
@@ -175,41 +172,49 @@ export const navItems = [
 export const heroSlides = [
   {
     id: 1,
-    image: images.hero.sourcing,
-    title: "Our principal product: gold",
+    image: images.hero.export,
+    title: "Buy assay-verified gold from Kampala",
     description:
-      "Gold is scarce, enduring, and central to economies worldwide. From fair-price buying and certified export coordination to responsible-sourcing controls, it is the foundation of everything we do across East and Central Africa.",
-    cta: { label: "Learn more", href: "/about-gold" },
-    tab: "About gold",
+      "Institutional buyers purchase fine gold from Diamond Capital Africa. Delivery is FOB Kampala or CIF Dubai. The price is on request.",
+    cta: { label: "Buy gold", href: "/contact?subject=Buy%20Gold" },
+    tab: "Buy gold",
   },
   {
     id: 2,
-    image: images.hero.refining,
-    title: "Building modern processing infrastructure",
+    image: images.hero.sourcing,
+    title: "10 oz, 1 kg, and 12.5 kg bars",
     description:
-      "Diamond Capital Africa is seeking investment to establish a modern gold refinery and assay laboratory, while working with mining, refining, logistics and international trading stakeholders.",
-    cta: { label: "Investment opportunity", href: "/investors/investment-opportunity" },
-    tab: "Platform",
+      "Formats follow the lot. Each written offer states the kilos, the assay, the price, and the incoterm before you commit.",
+    cta: { label: "Request this offer", href: "/contact?subject=Buy%20Gold" },
+    tab: "The offer",
   },
   {
     id: 3,
-    image: images.hero.export,
-    title: "Trusted partner for miners & exporters",
-    description:
-      "From collection centres across Uganda to export facilitation and institutional coordination, we connect verified participants to markets with regulatory compliance and OECD-aligned due diligence.",
-    cta: { label: "Our services", href: "/services" },
-    tab: "Export",
-  },
-  {
-    id: 4,
     image: images.pageHero.operations,
-    title: "Sell gold to us. Buy gold from us.",
+    title: "FOB Kampala or CIF Dubai",
     description:
-      "We buy verified gold at our collection centres and from licensed suppliers, then sell it ourselves.",
-    cta: { label: "Sell gold", href: "/services#buying" },
-    tab: "Buying",
+      "Middle East importers can take CIF Dubai. Experienced buyers can collect FOB Kampala. Settlement is in USD.",
+    cta: { label: "How to buy", href: "/how-to-buy" },
+    tab: "Delivery",
   },
 ];
+
+/** Public commercial offer. Quantity is quoted per lot. Do not invent a stock figure. */
+export const buyerOffer = {
+  eyebrow: "Current offer",
+  title: "Assay-verified fine gold",
+  summary:
+    "Buy from Diamond Capital Africa. Tell us your company, country, monthly kilos, and delivery. We reply with a written offer.",
+  terms: [
+    { label: "Form", value: "10 oz, 1 kg, and 12.5 kg bars, where the lot allows" },
+    { label: "Purity", value: "Assay certificate issued with the lot" },
+    { label: "Delivery", value: "FOB Kampala or CIF Dubai" },
+    { label: "Price", value: "On request, against the spot price" },
+    { label: "Settlement", value: "USD" },
+  ],
+  note: "The written offer confirms the kilos available for that lot, the purity, the price, and the incoterm.",
+  cta: { label: "Buy gold", href: "/contact?subject=Buy%20Gold" },
+} as const;
 
 export const marketPrices = [
   { label: "GOLD (US$/oz)", value: "4,244", change: -0.31 },
@@ -220,32 +225,12 @@ export const marketPrices = [
 export { events } from "./events";
 
 export const companyStats = [
-  { label: "Collection centres", value: "2", suffix: "Kampala & Arua" },
-  {
-    label: "Headquarters",
-    value: "Kampala",
-    suffix: "Nakasero, Uganda",
-  },
-  {
-    label: "Platform focus",
-    value: "Planned",
-    suffix: "refinery & assay laboratory",
-  },
-  {
-    label: "Capital raise",
-    value: "USD 4M",
-    suffix: "preliminary requirement",
-  },
-  {
-    label: "Initial capacity",
-    value: "50",
-    suffix: "kg/month (planned)",
-  },
-  {
-    label: "Network",
-    value: "Institutional",
-    suffix: "verified supply coordination",
-  },
+  { label: "Product", value: "Fine gold", suffix: "assay with the lot" },
+  { label: "Formats", value: "10 oz · 1 kg · 12.5 kg", suffix: "where the lot allows" },
+  { label: "Delivery", value: "FOB or CIF", suffix: "Kampala or Dubai" },
+  { label: "Price", value: "On request", suffix: "USD settlement" },
+  { label: "Headquarters", value: "Kampala", suffix: "Nakasero, Uganda" },
+  { label: "Offices", value: "2", suffix: "Kampala & Arua" },
 ];
 
 export const quarterlyStats = {
@@ -369,38 +354,38 @@ export const esgCards = [
 ];
 
 export const serviceProcess = [
-  { step: 1, label: "Collection", href: "/services#buying" },
+  { step: 1, label: "Enquire", href: "/contact?subject=Buy%20Gold" },
   { step: 2, label: "Assay", href: "/services#assay" },
-  { step: 3, label: "Refining", href: "/services#refining" },
+  { step: 3, label: "Offer", href: "/services#buying" },
   { step: 4, label: "Export", href: "/services#export" },
 ];
 
 export const services = [
   {
     id: "buying",
-    title: "Sell Gold to DCA",
-    shortTitle: "We Buy Gold",
-    tagline: "Transparent quotes and same-day settlement",
+    title: "Buy gold from DCA",
+    shortTitle: "Buy gold",
+    tagline: "Assay-verified fine gold. Price on request.",
     description:
-      "We purchase gold from licensed artisanal miners, small-scale operators, and institutional sellers at transparent, LBMA-referenced spot prices. Same-day payment via mobile money or bank transfer.",
+      "Institutional buyers purchase assay-verified fine gold from Diamond Capital Africa. Formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. Delivery is FOB Kampala or CIF Dubai. The written offer states quantity, purity, price, and incoterm.",
     image: images.services.buying,
     highlights: [
-      { label: "Pricing", value: "LBMA-referenced spot" },
-      { label: "Payment", value: "Same day" },
-      { label: "Coverage", value: "2 centres" },
+      { label: "Form", value: "10 oz, 1 kg, 12.5 kg" },
+      { label: "Purity", value: "Assay with the lot" },
+      { label: "Delivery", value: "FOB or CIF" },
     ],
     features: [
-      "Live spot-price quotes",
-      "On-site or refinery collection",
-      "Instant assay verification",
-      "Full tax documentation",
+      "Written offer before you commit",
+      "Assay certificate with the lot",
+      "FOB Kampala or CIF Dubai",
+      "USD settlement",
     ],
     steps: [
-      "Request a live quote by phone or at any collection centre",
-      "On-site fire assay confirms purity and weight",
-      "Receive payment via mobile money or bank transfer",
+      "Send your company, country, monthly kilos, and delivery preference",
+      "Receive a written offer with quantity, purity, price, and incoterm",
+      "Complete KYC and the sale contract, then take delivery",
     ],
-    cta: { label: "Get a buying quote", subject: "Gold Buying Enquiry" },
+    cta: { label: "Buy gold", subject: "Buy Gold" },
   },
   {
     id: "refining",
@@ -434,7 +419,7 @@ export const services = [
     shortTitle: "Assay",
     tagline: "Certified results within 24 hours",
     description:
-      "Independent fire assay and XRF analysis services for miners, banks, and exporters. Results certified within 24 hours.",
+      "Fire assay and XRF for buyers, banks, and exporters. Results certified within 24 hours.",
     image: images.services.assay,
     highlights: [
       { label: "Methods", value: "Fire assay & XRF" },
@@ -458,49 +443,79 @@ export const services = [
     id: "export",
     title: "Export Services",
     shortTitle: "Export",
-    tagline: "Licensed, insured, globally delivered",
+    tagline: "Clearance and export documents",
     description:
-      "End-to-end export facilitation including Bank of Uganda clearance, customs documentation, secure logistics, and international buyer matching.",
+      "Bank of Uganda clearance and customs documents for a gold shipment. This covers metal bought from Diamond Capital Africa and metal the client already holds. Ask the shipping desk when you also want the lot moved.",
     image: images.services.export,
     highlights: [
-      { label: "Clearance", value: "BoU process" },
-      { label: "Logistics", value: "Insured freight" },
-      { label: "Markets", value: "Regional & intl." },
+      { label: "Clearance", value: "BoU where required" },
+      { label: "Papers", value: "Customs file" },
+      { label: "Metal", value: "Any client's lot" },
     ],
     features: [
-      "BoU export documentation support",
-      "Insured air freight coordination",
-      "Institutional delivery arrangements",
-      "Multi-currency settlement where agreed",
+      "Export documents for the route",
+      "Bank of Uganda clearance where the shipment requires it",
+      "Customs paperwork prepared with the shipment file",
+      "Works with your forwarder or with the shipping desk",
     ],
     steps: [
-      "Export permit and customs documentation prepared",
-      "Secure insured logistics to international buyers",
-      "Settlement in USD, EUR, or other agreed currencies",
+      "Tell us the origin, destination, weight, and who owns the metal",
+      "We set out the documents the route requires",
+      "Clearance proceeds once the shipment file is agreed",
+    ],
+    cta: { label: "Start an export", subject: "Export Services" },
+  },
+  {
+    id: "shipping",
+    title: "Secure gold shipping",
+    shortTitle: "Shipping",
+    tagline: "Insured gold shipment for any client",
+    description:
+      "Ship gold you already hold, or gold you buy from Diamond Capital Africa. Tell us where the metal is, where it needs to go, and the weight. The quote names the route, the insurance, and the point where risk passes. Air cargo from Uganda leaves through Entebbe.",
+    image: images.services.export,
+    highlights: [
+      { label: "From", value: "Kampala / Entebbe" },
+      { label: "Cover", value: "Insured freight" },
+      { label: "Terms", value: "FOB, CIF, escorted" },
+    ],
+    features: [
+      "Open to any client, including gold you already hold",
+      "Quote before the metal moves",
+      "Air cargo through Entebbe when the route leaves Uganda",
+      "Export documents where the route requires them",
+    ],
+    steps: [
+      "Send your company, the origin, the destination, and the weight",
+      "We confirm the route, the insured value, and where risk passes",
+      "The shipment moves after the contract and the file are agreed",
     ],
     deliveryOptions: [
       {
         name: "FOB Kampala",
         description:
-          "Buyer arranges insured collection from our Kampala vault. Lowest-cost option for experienced importers.",
+          "Handover at the agreed Kampala point. You arrange the onward flight, or ask us to quote it.",
       },
       {
         name: "CIF Dubai",
         description:
-          "We arrange freight and insurance to Dubai. Suitable for Middle East buyers and re-export hubs.",
+          "We arrange freight and insurance to the agreed Dubai point. Destination clearance and duty stay with you unless the quote says otherwise.",
       },
       {
         name: "Escorted insured delivery",
         description:
-          "Secure, insured delivery to agreed international destinations with full chain-of-custody documentation.",
+          "For an agreed destination, the contract names the route, the escort, and the insurance.",
       },
     ],
-    cta: { label: "Start an export", subject: "Gold Export Enquiry" },
+    guide: {
+      label: "Read the shipping guide",
+      href: "/guides/buy-gold-export-and-transport",
+    },
+    cta: { label: "Request a shipping quote", subject: "Secure gold shipping" },
   },
   {
     id: "buyer-due-diligence",
     title: "Gold Supplier Due Diligence",
-    shortTitle: "Supplier Due Diligence",
+    shortTitle: "Due diligence",
     tagline: "Review a prospective gold seller before you commit",
     description:
       "For institutional and serious private buyers assessing a gold seller or supplier other than DCA, we can discuss a scoped review of the counterparty and proposed transaction. Depending on the agreed scope and available records, checks may cover company identity, representatives and authority, applicable licence information, source and lot documentation, assay records, and export, payment or delivery arrangements. DCA also sells gold; we disclose that commercial interest, and a review does not require you to buy from DCA.",
@@ -545,10 +560,10 @@ export const operations = [
     title: "Collection Centres",
     location: "Kampala & Arua",
     description:
-      "Collection centres in Kampala and Arua provide miners with accessible, fair-price gold buying, on-site checks, and transparent documentation.",
-    capacity: "Regional coverage",
+      "Kampala and Arua handle receiving, checks, and vaulting for export lots, with documentation for the buyer.",
+    capacity: "Kampala and Arua",
     image: images.operations.centres,
-    imageAlt: "Raw gold nuggets sourced from licensed miners",
+    imageAlt: "Gold handled at the Kampala and Arua offices",
   },
   {
     id: "supply-chain",
@@ -597,7 +612,7 @@ export const values = [
   },
   {
     title: "Community",
-    description: "Fair returns for miners and investment in the communities where we operate.",
+    description: "Fair dealing with the communities where we operate.",
   },
   {
     title: "Compliance",

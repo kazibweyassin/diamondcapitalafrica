@@ -10,13 +10,13 @@ export default function FaqSection() {
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <SectionHeader title="Gold in Uganda & Africa: common questions" />
         <p className="mb-8 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
-          {company.name} is a licensed gold dealer and exporter in Kampala,
-          developing a proposed refining and assay platform. We coordinate
-          assay-verified gold supply for institutional buyers across East and
-          Central Africa.
+          {company.name} sells assay-verified fine gold from Kampala. Delivery
+          is FOB Kampala or CIF Dubai. The price is on request.
         </p>
         <div className="divide-y divide-border rounded-lg border border-border bg-white">
-          {goldFaqs.map((faq) => (
+          {goldFaqs
+            .filter((faq) => !/refinery/i.test(faq.question))
+            .map((faq) => (
             <details key={faq.question} className="group px-5 py-4 sm:px-6">
               <summary className="cursor-pointer list-none text-sm font-semibold text-primary marker:content-none sm:text-base [&::-webkit-details-marker]:hidden">
                 {faq.question}

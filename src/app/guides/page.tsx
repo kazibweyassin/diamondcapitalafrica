@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Buyer Guides | Gold Export & Scam Awareness",
   description:
-    "Practical gold-buyer guides from Diamond Capital Africa: Uganda export documents, gold assay and purity, FOB Kampala versus CIF Dubai, fake gold bars, scams, and how to buy gold safely.",
+    "Practical guides from Diamond Capital Africa for gold buyers and for freight, insurance, and secure-transport firms: how to buy from Kampala, FOB versus CIF, export documents, assay, and scam warning signs.",
   path: "/guides",
   keywords: [
     "gold buyer guides",
@@ -40,8 +40,8 @@ export default function GuidesIndexPage() {
             Buyer guides
           </h1>
           <p className="mt-3 max-w-2xl text-white/80">
-            Practical guidance from {company.name} on gold products, legitimate
-            exports, counterparty checks, and common fraud warning signs.
+            Practical guidance from {company.name} for buyers of assay-verified
+            gold, and for firms that can export, insure, or carry it.
           </p>
         </div>
       </section>

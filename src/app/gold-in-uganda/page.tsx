@@ -11,13 +11,15 @@ import { faqJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Gold in Uganda | Where to Buy from a Licensed Dealer",
   description:
-    "Where to buy gold in Uganda: licensed dealer Diamond Capital Africa in Kampala. CIF Dubai and European export coordination, Gold Savings from $20, live spot pricing. Developing a proposed refining platform.",
+    "Where to buy gold in Uganda: Diamond Capital Africa in Kampala sells assay-verified fine gold. FOB Kampala or CIF Dubai. Price on request.",
   path: "/gold-in-uganda",
   image: images.hero.sourcing,
   keywords: [
     "gold in Uganda",
     "where to buy gold Uganda",
-    "gold seller Uganda",
+    "gold exporter Uganda",
+    "FOB Kampala gold",
+    "wholesale gold bars",
     "gold dealer Uganda",
     "buy gold bars Uganda",
     "CIF Dubai gold Uganda",
@@ -26,25 +28,25 @@ export const metadata = pageMetadata({
 });
 
 const highlights = [
-  "Collection centres in Kampala and Arua",
-  "Proposed modern gold refinery and assay laboratory under development",
-  "Assay verification and chain-of-custody documentation",
-  "OECD-aligned responsible sourcing and traceability goals",
-  "Export facilitation for institutional and international buyers",
+  "Assay-verified fine gold, with the certificate on the lot",
+  "10 oz, 1 kg, and 12.5 kg bars where the lot allows",
+  "FOB Kampala or CIF Dubai",
+  "Price on request, settled in USD",
+  "Export documentation for institutional buyers",
 ];
 
 const sections = [
   {
-    title: "Uganda's growing gold sector",
-    body: "Uganda is one of Africa's fastest-growing gold economies. Gold exports have outpaced traditional commodities, supported by new refining capacity, central bank purchasing programmes, and tighter licensing rules. Formal buyers play a critical role in bringing artisanal production into transparent markets.",
+    title: "Buy gold from a licensed Kampala dealer",
+    body: "Diamond Capital Africa sells assay-verified fine gold from Kampala. The written offer states the kilos, purity, price, and incoterm before you commit.",
   },
   {
-    title: "Licensed gold buying for miners",
-    body: "Diamond Capital Africa operates collection centres in Kampala and Arua. Miners receive fair-price buying, on-site checks, and documentation that supports formal trade and export readiness.",
+    title: "What you can request",
+    body: "Typical formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. Tell us your company, country, monthly kilos, and whether you want FOB Kampala or CIF Dubai.",
   },
   {
-    title: "Processing platform and export from Kampala",
-    body: "Diamond Capital Africa is seeking investment to establish a modern gold refinery and assay laboratory. While the platform is under development, DCA coordinates assay documentation, vaulting arrangements, Bank of Uganda clearance, customs paperwork, and international logistics for exporters and institutional buyers.",
+    title: "Delivery from Kampala",
+    body: "Experienced buyers can collect FOB Kampala. Middle East importers can take CIF Dubai. European buyers can ask for escorted insured delivery. Bank of Uganda clearance and customs paperwork are part of the export where required.",
   },
   ...internationalBuyerRegions.map((region) => ({
     title: region.title,
@@ -70,12 +72,11 @@ export default function GoldInUgandaPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-primary/60" />
         <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 lg:px-8">
           <h1 className="max-w-3xl text-3xl font-bold text-white md:text-4xl">
-            Gold in Uganda: buying, processing plans & export
+            Buy gold in Uganda from a licensed dealer
           </h1>
           <p className="mt-3 max-w-2xl text-white/80">
-            {company.name} connects licensed miners to international markets
-            through fair buying, export coordination, and a proposed modern
-            processing platform.
+            {company.name} sells assay-verified fine gold from Kampala, with
+            FOB Kampala or CIF Dubai delivery. The price is on request.
           </p>
         </div>
       </section>
@@ -84,13 +85,11 @@ export default function GoldInUgandaPage() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <h2 className="mb-4 text-2xl font-bold text-primary">
-              Why miners and buyers choose {company.shortName}
+              Why buyers purchase from {company.shortName}
             </h2>
             <p className="mb-6 leading-relaxed text-muted">
-              Whether you are an artisanal miner selling concentrate, a trader
-              seeking assay-backed inventory, or an exporter targeting LBMA-standard
-              bars, {company.name} provides end-to-end gold services across Uganda
-              and East Africa.
+              The contract is with {company.name}. You receive a written offer
+              with quantity, purity, price, and delivery before you commit.
             </p>
             <ul className="space-y-3">
               {highlights.map((item) => (
@@ -104,13 +103,13 @@ export default function GoldInUgandaPage() {
           <div className="rounded-lg border border-border bg-section-alt p-6 md:p-8">
             <h3 className="mb-2 text-lg font-bold text-primary">Talk to our team</h3>
             <p className="mb-4 text-sm text-muted">
-              Contact {company.contactName} for gold prices, refining slots, or
-              export enquiries.
+              Contact {company.contactName} with your company, country, monthly
+              kilos, and delivery.
             </p>
             <RotatingPhones variant="card" />
             <p className="mb-6 text-sm text-muted">{company.email}</p>
             <Link
-              href="/contact?subject=Gold%20Buying%20Enquiry"
+              href="/contact?subject=Buy%20Gold"
               className="inline-flex items-center gap-1 rounded bg-gold px-5 py-2.5 text-sm font-semibold text-primary transition hover:bg-gold-light"
             >
               Get in touch

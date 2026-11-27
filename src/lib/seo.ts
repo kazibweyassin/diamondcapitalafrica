@@ -29,8 +29,10 @@ export const defaultOgImageSize = { width: 1200, height: 630 };
 /** Shared keywords. Keep aligned with public/llms.txt */
 export const siteKeywords = [
   "buy gold Uganda",
-  "gold seller Uganda",
-  "gold supplier Uganda",
+  "gold exporter Uganda",
+  "FOB Kampala gold",
+  "CIF Dubai gold",
+  "wholesale gold bars",
   "gold dealer Uganda",
   "gold bullion Uganda",
   "gold bullion Africa",
@@ -249,7 +251,7 @@ export function websiteJsonLd() {
     inLanguage: "en-UG",
     about: {
       "@type": "Thing",
-      name: "Licensed gold dealer and exporter in Uganda developing a planned refining and assay platform",
+      name: "Licensed gold dealer and exporter of assay-verified fine gold in Uganda",
     },
     publisher: {
       "@type": "Organization",

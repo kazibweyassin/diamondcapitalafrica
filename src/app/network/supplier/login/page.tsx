@@ -7,6 +7,7 @@ export const metadata = pageMetadata({
   description:
     "Verified suppliers sign in to offer a gold lot to Diamond Capital Africa.",
   path: "/network/supplier/login",
+  robots: { index: false, follow: false },
 });
 
 export default function SupplierLoginPage() {

@@ -9,35 +9,41 @@ import MarketPrices from "@/components/MarketPrices";
 import EventsCalendar from "@/components/EventsCalendar";
 import CompanyStats from "@/components/CompanyStats";
 import NetworkPromo from "@/components/NetworkPromo";
-import InvestmentPromo from "@/components/InvestmentPromo";
+import BuyerOffer from "@/components/BuyerOffer";
+import ArticleLead from "@/components/ArticleLead";
 import ReportsSection from "@/components/ReportsSection";
 import ESGHub from "@/components/ESGHub";
 import FaqSection from "@/components/FaqSection";
 
 export const metadata = pageMetadata({
-  title: "Buy Gold Uganda | Licensed Dealer & Exporter",
-  description: `${company.name} is a licensed gold dealer and exporter in Kampala, Uganda, developing a proposed refining and assay platform. Wholesale export coordination, live DCA spot pricing, and Gold Savings from $20.`,
+  title: "Buy Gold Uganda | FOB Kampala & CIF Dubai",
+  description: `${company.name} sells assay-verified fine gold from Kampala. 10 oz, 1 kg, and 12.5 kg bars where the lot allows. FOB Kampala or CIF Dubai. Price on request.`,
   path: "/",
-  image: "/images/heroes/home-sourcing.jpg",
+  image: "/images/heroes/home-export.jpg",
   keywords: [
     "buy gold Uganda",
-    "gold seller Uganda",
-    "gold supplier Kampala",
+    "gold exporter Uganda",
+    "FOB Kampala gold",
+    "CIF Dubai gold",
+    "wholesale gold bars",
     "gold bullion Uganda",
     "gold export East Africa",
-    "gold savings Uganda",
     "buy gold bars Africa",
-    "gold investment Uganda",
   ],
 });
 
 export default function Home() {
   return (
     <>
-      <JsonLd data={faqJsonLd(goldFaqs)} />
+      <JsonLd
+        data={faqJsonLd(
+          goldFaqs.filter((faq) => !/refinery/i.test(faq.question)),
+        )}
+      />
       <JsonLd data={goldOfferingsJsonLd()} />
       <HeroCarousel />
-      <InvestmentPromo />
+      <BuyerOffer />
+      <ArticleLead />
 
       <div className="mx-auto max-w-7xl px-4 lg:px-8">
         <div className="grid gap-0 lg:grid-cols-2 lg:gap-12">

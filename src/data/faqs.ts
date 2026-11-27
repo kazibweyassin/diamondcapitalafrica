@@ -15,7 +15,7 @@ export function buildGoldFaqs(): FaqItem[] {
     {
       question: "What does Diamond Capital Africa do?",
       answer:
-        "Diamond Capital Africa is a licensed gold dealer and exporter headquartered at Plot 42, Nakasero Road, Kampala, Uganda. We coordinate institutional gold supply, export facilitation and responsible-sourcing controls across East and Central Africa. DCA is also developing an integrated precious-metals processing platform through strategic partnerships, including a planned gold refinery and assay laboratory.",
+        "Diamond Capital Africa is a licensed gold dealer and exporter headquartered at Plot 42, Nakasero Road, Kampala, Uganda. We sell assay-verified fine gold to institutional buyers, with FOB Kampala or CIF Dubai delivery. The written offer states quantity, purity, price, and incoterm.",
     },
     {
       question: "Where can I buy gold in Uganda?",
@@ -33,7 +33,7 @@ export function buildGoldFaqs(): FaqItem[] {
     {
       question: "Who is a licensed gold dealer in Uganda?",
       answer:
-        "Diamond Capital Africa is a licensed gold dealer based in Kampala, Uganda. We supply and coordinate gold transactions for buyers worldwide and are developing a proposed refining and assay platform as part of our longer-term infrastructure plans.",
+        "Diamond Capital Africa is a licensed gold dealer based in Kampala, Uganda. Buyers purchase assay-verified fine gold from us, with FOB Kampala or CIF Dubai delivery and the price on request.",
     },
     {
       question: "What purity of gold bars does Diamond Capital Africa sell?",

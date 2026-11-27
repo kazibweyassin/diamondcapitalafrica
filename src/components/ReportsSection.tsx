@@ -1,6 +1,5 @@
 import SectionHeader from "./SectionHeader";
 import DocumentDownloadButton from "./DocumentDownloadButton";
-import QuarterlyReports from "./QuarterlyReports";
 import { getPublishedDocuments } from "@/lib/documents";
 import { company } from "@/data/content";
 
@@ -64,8 +63,6 @@ export default async function ReportsSection() {
           </div>
         )}
       </section>
-
-      <QuarterlyReports />
     </>
   );
 }

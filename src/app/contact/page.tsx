@@ -12,23 +12,42 @@ import { useActiveWhatsAppUrl } from "@/lib/whatsapp";
 import RotatingPhones from "@/components/RotatingPhones";
 
 const subjects = [
-  "Gold Buying Enquiry",
-  "Individual Gold Buying Question",
-  "Refining Services",
-  "Assay & Testing",
+  "Buy Gold",
   "Export Services",
+  "Gold export and transport",
+  "Secure gold shipping",
+  "Assay & Testing",
   "Gold Supplier Due Diligence",
   "Seller Licence Review",
   "Institutional Network Access",
-  "Verified Supplier Application",
   "Investor Relations",
   "Media Enquiry",
   "Other",
 ];
 
+const purchaseSubjects = new Set(["Buy Gold", "Export Services"]);
+const shippingSubjects = new Set(["Secure gold shipping"]);
+
+const deliveryOptions = [
+  "FOB Kampala",
+  "CIF Dubai",
+  "Escorted insured delivery",
+] as const;
+
+const subjectAliases: Record<string, string> = {
+  "Gold Buying Enquiry": "Buy Gold",
+  "Gold Export Enquiry": "Buy Gold",
+  "Individual Gold Buying Question": "Buy Gold",
+  "Verified Supplier Application": "Buy Gold",
+  "Refining Services": "Other",
+};
+
 function ContactForm() {
   const searchParams = useSearchParams();
-  const defaultSubject = searchParams.get("subject") ?? subjects[0];
+  const requested = searchParams.get("subject");
+  const defaultSubject =
+    (requested && subjectAliases[requested]) ||
+    (requested && subjects.includes(requested) ? requested : subjects[0]);
 
   const [submitted, setSubmitted] = useState(false);
   const [referenceId, setReferenceId] = useState("");
@@ -37,6 +56,13 @@ function ContactForm() {
     name: "",
     email: "",
     phone: "",
+    company: "",
+    country: "",
+    monthlyKilos: "",
+    delivery: deliveryOptions[0] as string,
+    origin: "",
+    destination: "",
+    weight: "",
     subject: defaultSubject,
     message: "",
   });
@@ -50,7 +76,21 @@ function ContactForm() {
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
       next.email = "Enter a valid email";
     }
-    if (!form.message.trim()) next.message = "Message is required";
+    const purchase = purchaseSubjects.has(form.subject);
+    const shipping = shippingSubjects.has(form.subject);
+    if (purchase) {
+      if (!form.company.trim()) next.company = "Company is required";
+      if (!form.country.trim()) next.country = "Country is required";
+      if (!form.monthlyKilos.trim()) next.monthlyKilos = "Monthly kilos are required";
+      if (!form.delivery) next.delivery = "Delivery is required";
+    } else if (shipping) {
+      if (!form.company.trim()) next.company = "Company is required";
+      if (!form.origin.trim()) next.origin = "Origin is required";
+      if (!form.destination.trim()) next.destination = "Destination is required";
+      if (!form.weight.trim()) next.weight = "Weight is required";
+    } else if (!form.message.trim() || form.message.trim().length < 10) {
+      next.message = "Message must be at least 10 characters";
+    }
     setErrors(next);
     return Object.keys(next).length === 0;
   }
@@ -63,10 +103,37 @@ function ContactForm() {
     setServerError("");
 
     try {
+      const purchase = purchaseSubjects.has(form.subject);
+      const shipping = shippingSubjects.has(form.subject);
+      const details = purchase
+        ? [
+            `Company: ${form.company.trim()}`,
+            `Country: ${form.country.trim()}`,
+            `Monthly volume: ${form.monthlyKilos.trim()}`,
+            `Delivery: ${form.delivery}`,
+          ]
+        : shipping
+          ? [
+              `Company: ${form.company.trim()}`,
+              `Origin: ${form.origin.trim()}`,
+              `Destination: ${form.destination.trim()}`,
+              `Weight: ${form.weight.trim()}`,
+            ]
+          : [];
+      const message = [...details, form.message.trim()]
+        .filter(Boolean)
+        .join("\n");
+
       const res = await fetch("/api/enquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          phone: form.phone,
+          subject: form.subject,
+          message,
+        }),
       });
 
       const json = await res.json();
@@ -105,6 +172,13 @@ function ContactForm() {
               name: "",
               email: "",
               phone: "",
+              company: "",
+              country: "",
+              monthlyKilos: "",
+              delivery: deliveryOptions[0],
+              origin: "",
+              destination: "",
+              weight: "",
               subject: subjects[0],
               message: "",
             });
@@ -166,6 +240,141 @@ function ContactForm() {
           className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
         />
       </div>
+      {purchaseSubjects.has(form.subject) && (
+        <>
+          <div>
+            <label htmlFor="company" className="mb-1 block text-sm font-medium">
+              Company
+            </label>
+            <input
+              id="company"
+              type="text"
+              value={form.company}
+              onChange={(e) => setForm({ ...form, company: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.company && (
+              <p className="mt-1 text-xs text-red-500">{errors.company}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="country" className="mb-1 block text-sm font-medium">
+              Country
+            </label>
+            <input
+              id="country"
+              type="text"
+              value={form.country}
+              onChange={(e) => setForm({ ...form, country: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.country && (
+              <p className="mt-1 text-xs text-red-500">{errors.country}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="monthlyKilos" className="mb-1 block text-sm font-medium">
+              Monthly kilos
+            </label>
+            <input
+              id="monthlyKilos"
+              type="text"
+              placeholder="e.g. 10 kg"
+              value={form.monthlyKilos}
+              onChange={(e) => setForm({ ...form, monthlyKilos: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.monthlyKilos && (
+              <p className="mt-1 text-xs text-red-500">{errors.monthlyKilos}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="delivery" className="mb-1 block text-sm font-medium">
+              Delivery
+            </label>
+            <select
+              id="delivery"
+              value={form.delivery}
+              onChange={(e) => setForm({ ...form, delivery: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            >
+              {deliveryOptions.map((option) => (
+                <option key={option}>{option}</option>
+              ))}
+            </select>
+            {errors.delivery && (
+              <p className="mt-1 text-xs text-red-500">{errors.delivery}</p>
+            )}
+          </div>
+        </>
+      )}
+      {shippingSubjects.has(form.subject) && (
+        <>
+          <div>
+            <label htmlFor="company" className="mb-1 block text-sm font-medium">
+              Company
+            </label>
+            <input
+              id="company"
+              type="text"
+              value={form.company}
+              onChange={(e) => setForm({ ...form, company: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.company && (
+              <p className="mt-1 text-xs text-red-500">{errors.company}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="origin" className="mb-1 block text-sm font-medium">
+              Origin
+            </label>
+            <input
+              id="origin"
+              type="text"
+              placeholder="Where the gold is now"
+              value={form.origin}
+              onChange={(e) => setForm({ ...form, origin: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.origin && (
+              <p className="mt-1 text-xs text-red-500">{errors.origin}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="destination" className="mb-1 block text-sm font-medium">
+              Destination
+            </label>
+            <input
+              id="destination"
+              type="text"
+              placeholder="Where it needs to go"
+              value={form.destination}
+              onChange={(e) => setForm({ ...form, destination: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.destination && (
+              <p className="mt-1 text-xs text-red-500">{errors.destination}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="weight" className="mb-1 block text-sm font-medium">
+              Weight
+            </label>
+            <input
+              id="weight"
+              type="text"
+              placeholder="e.g. 5 kg"
+              value={form.weight}
+              onChange={(e) => setForm({ ...form, weight: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.weight && (
+              <p className="mt-1 text-xs text-red-500">{errors.weight}</p>
+            )}
+          </div>
+        </>
+      )}
       <div>
         <label htmlFor="subject" className="mb-1 block text-sm font-medium">
           Subject
@@ -184,6 +393,9 @@ function ContactForm() {
       <div>
         <label htmlFor="message" className="mb-1 block text-sm font-medium">
           Message
+          {purchaseSubjects.has(form.subject) || shippingSubjects.has(form.subject)
+            ? " (optional)"
+            : ""}
         </label>
         <textarea
           id="message"
@@ -201,7 +413,13 @@ function ContactForm() {
         disabled={submitting}
         className="w-full rounded bg-gold px-6 py-3 text-sm font-semibold text-primary transition hover:bg-gold-light disabled:opacity-60"
       >
-        {submitting ? "Sending..." : "Send Enquiry"}
+        {submitting
+          ? "Sending..."
+          : purchaseSubjects.has(form.subject)
+            ? "Request an offer"
+            : shippingSubjects.has(form.subject)
+              ? "Request a shipping quote"
+              : "Send Enquiry"}
       </button>
     </form>
   );
@@ -219,8 +437,8 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="mt-2 max-w-xl text-white/80">
-            Get in touch for gold price quotes, refining enquiries, or
-            partnership opportunities.
+            Buy assay-verified gold. Send your company, country, monthly kilos,
+            and delivery. We reply with a written offer.
           </p>
         </div>
       </section>

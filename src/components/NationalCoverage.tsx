@@ -7,9 +7,8 @@ export default function NationalCoverage() {
         National Coverage
       </h2>
       <p className="mb-6 max-w-2xl text-sm text-white/80 sm:mb-8 sm:text-base">
-        Our collection centres in Kampala and Arua ensure miners have access to
-        fair, transparent gold buying, reducing informal trade and strengthening
-        the formal economy.
+        Kampala and Arua handle receiving, checks, and vaulting for export
+        lots. Delivery to buyers is FOB Kampala or CIF Dubai.
       </p>
       <div className="grid grid-cols-2 gap-2 sm:max-w-md sm:gap-4">
         {collectionCentres.map((city) => (

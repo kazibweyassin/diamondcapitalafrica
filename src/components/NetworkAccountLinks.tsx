@@ -7,6 +7,8 @@ const accounts = [
   { href: "/network/supplier/login", label: "Supplier sign in" },
 ] as const;
 
+const supplierHrefs = new Set<string>(["/network/apply", "/network/supplier/login"]);
+
 export default function NetworkAccountLinks({
   current,
   tone = "onDark",
@@ -15,8 +17,10 @@ export default function NetworkAccountLinks({
   tone?: "onDark" | "onLight";
 }) {
   return (
-    <nav aria-label="Buyer and supplier accounts" className="flex flex-wrap gap-2">
-      {accounts.map((item) => {
+    <nav aria-label="Account links" className="flex flex-wrap gap-2">
+      {accounts
+        .filter((item) => supplierHrefs.has(current) || !supplierHrefs.has(item.href))
+        .map((item) => {
         const active = item.href === current;
         const className = active
           ? "inline-flex min-h-11 items-center justify-center rounded bg-gold px-3 py-2 text-sm font-semibold text-primary"
