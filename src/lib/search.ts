@@ -38,9 +38,9 @@ const staticPages: SearchResult[] = [
   },
   {
     title: "Buy Gold Bars",
-    href: "/services#export",
+    href: "/services#buying",
     excerpt:
-      "Institutional gold supply coordination. FOB Kampala, CIF Dubai, or insured delivery.",
+      "Assay-verified fine gold. 10 oz, 1 kg, and 12.5 kg bars where the lot allows. FOB Kampala or CIF Dubai. Price on request.",
     category: "Services",
   },
   {
@@ -82,7 +82,7 @@ const staticPages: SearchResult[] = [
     title: "Our Services",
     href: "/services",
     excerpt:
-      "Buy assay-verified fine gold. FOB Kampala, CIF Dubai, assay, and export.",
+      "Buy assay-verified fine gold, ship gold you already hold, clear an export, or book an assay.",
     category: "Services",
   },
   {

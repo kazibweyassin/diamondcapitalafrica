@@ -63,7 +63,7 @@ export default function GoldSavingsPage() {
               Why gold savings, not mining shares
             </h2>
             <p className="mb-6 leading-relaxed text-muted">
-              {company.name} is a licensed gold dealer and refinery. Our savings
+              {company.name} is a licensed gold dealer and exporter. Our savings
               programme lets you accumulate <strong>physical gold</strong> at
               transparent spot prices, backed by assay verification and vault
               operations we already run every day. This is bullion accumulation,

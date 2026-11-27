@@ -16,7 +16,7 @@ type Route = {
 
 // Core pages. Guides and news are generated below from their own data.
 const staticRoutes: Route[] = [
-  { path: "", changeFrequency: "weekly", priority: 1 },
+  { path: "", changeFrequency: "weekly", priority: 1, lastModified: "2026-11-27" },
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about-gold", changeFrequency: "monthly", priority: 0.8 },
   { path: "/investors/investment-opportunity", changeFrequency: "monthly", priority: 0.9 },
@@ -27,12 +27,12 @@ const staticRoutes: Route[] = [
   },
   { path: "/gold-in-uganda", changeFrequency: "monthly", priority: 0.9 },
   { path: "/gold-savings", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/network", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/services", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/how-to-buy", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/network", changeFrequency: "monthly", priority: 0.7, lastModified: "2026-11-27" },
+  { path: "/services", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-11-27" },
+  { path: "/how-to-buy", changeFrequency: "monthly", priority: 0.9, lastModified: "2026-11-27" },
   { path: "/operations", changeFrequency: "monthly", priority: 0.8 },
   { path: "/sustainability", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-11-27" },
   { path: "/legal/privacy", changeFrequency: "monthly", priority: 0.3 },
   { path: "/legal/terms", changeFrequency: "monthly", priority: 0.3 },
   { path: "/legal/cookies", changeFrequency: "monthly", priority: 0.3 },

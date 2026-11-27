@@ -39,6 +39,9 @@ export const siteKeywords = [
   "buy gold bars Africa",
   "gold export Uganda",
   "gold export Africa",
+  "secure gold shipping Uganda",
+  "ship gold Uganda",
+  "gold shipping Entebbe",
   "physical gold Uganda",
   "gold savings Uganda",
   "licensed gold dealer Uganda",
@@ -156,14 +159,15 @@ export function organizationJsonLd() {
     ],
     knowsAbout: [
       "Gold dealing",
-      "Gold selling",
+      "Wholesale gold bars",
       "Gold bullion supply",
-      "Gold refining",
+      "Secure gold shipping",
       "Gold export",
       "Fire assay",
       "LBMA gold bars",
       "Responsible gold sourcing",
       "Physical gold savings",
+      "Gold refining",
     ],
     sameAs: socialLinks.map((link) => link.href),
   };
@@ -193,21 +197,36 @@ export function localBusinessJsonLd() {
     },
     areaServed: ["Uganda", "East Africa", "Central Africa"],
     serviceType: [
-      "Gold selling",
+      "Sale of assay-verified fine gold",
+      "Secure gold shipping",
       "Gold bullion supply",
       "Gold export",
-      "Gold refining",
       "Gold assay testing",
     ],
   };
 }
 
+const serviceSchemaOrder = [
+  "buying",
+  "shipping",
+  "export",
+  "assay",
+  "buyer-due-diligence",
+  "refining",
+];
+
 export function servicesJsonLd() {
+  const ordered = [...services].sort((a, b) => {
+    const ai = serviceSchemaOrder.indexOf(a.id);
+    const bi = serviceSchemaOrder.indexOf(b.id);
+    return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+  });
+
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Gold services in Uganda",
-    itemListElement: services.map((service, index) => ({
+    itemListElement: ordered.map((service, index) => ({
       "@type": "ListItem",
       position: index + 1,
       item: {
@@ -279,10 +298,10 @@ export function goldOfferingsJsonLd() {
         position: 1,
         item: {
           "@type": "Service",
-          name: "Institutional Gold Export Coordination",
+          name: "Buy gold",
           description:
-            "Assay-verified gold supply coordination with FOB Kampala, CIF Dubai, or insured delivery arrangements. Pricing on request.",
-          url: absoluteUrl("/services#export"),
+            "Assay-verified fine gold. 10 oz, 1 kg, and 12.5 kg bars where the lot allows. FOB Kampala or CIF Dubai. The written offer states quantity, purity, price, and incoterm. Price on request.",
+          url: absoluteUrl("/services#buying"),
           provider,
           areaServed: ["Uganda", "East Africa", "Central Africa", "Worldwide"],
         },
@@ -292,12 +311,12 @@ export function goldOfferingsJsonLd() {
         position: 2,
         item: {
           "@type": "Service",
-          name: "Gold Savings",
+          name: "Secure gold shipping",
           description:
-            "Physical fine gold accumulation from $20 via USDT. Redeem from 20 g at Kampala or Arua.",
-          url: absoluteUrl("/gold-savings"),
+            "Insured shipment for any client, including gold the client already holds. The quote names the route, the insurance, and the point where risk passes. Air cargo from Uganda leaves through Entebbe.",
+          url: absoluteUrl("/services#shipping"),
           provider,
-          areaServed: ["Uganda", "East Africa", "Central Africa", "Worldwide"],
+          areaServed: ["Uganda", "East Africa", "Central Africa"],
         },
       },
       {
@@ -305,10 +324,10 @@ export function goldOfferingsJsonLd() {
         position: 3,
         item: {
           "@type": "Service",
-          name: "Strategic Investment Opportunity",
+          name: "Gold Savings",
           description:
-            "Development-stage capital formation for a proposed gold refinery, assay laboratory and responsible-sourcing platform.",
-          url: absoluteUrl("/investors/investment-opportunity"),
+            "Physical fine gold accumulation from $20 via USDT. Redeem from 20 g at Kampala or Arua.",
+          url: absoluteUrl("/gold-savings"),
           provider,
           areaServed: ["Uganda", "East Africa", "Central Africa", "Worldwide"],
         },

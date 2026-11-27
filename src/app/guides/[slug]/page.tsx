@@ -134,7 +134,7 @@ export default async function GuidePage({
           </p>
           <p className="mt-2 text-muted">
             {guide.ctaNote ??
-              `${company.name} is a licensed gold dealer and exporter in Kampala, developing a proposed refinery. Serious buyers should follow the published procedure, not cold social-media shortcuts.`}
+              `${company.name} is a licensed gold dealer and exporter in Kampala. Buyers receive a written offer with quantity, purity, price, and incoterm. Follow the published procedure on this site.`}
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link

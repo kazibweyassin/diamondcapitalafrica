@@ -16,6 +16,8 @@ const serviceOrder = [
   "refining",
 ];
 
+const barFormats = ["10 oz", "1 kg", "12.5 kg"];
+
 export const metadata = pageMetadata({
   title: "Gold Services | Buy, Ship, Export & Assay",
   description:
@@ -103,6 +105,39 @@ export default function ServicesPage() {
                 <p className="mt-3 leading-relaxed text-muted">
                   {service.description}
                 </p>
+                {service.id === "buying" && (
+                  <dl className="mt-6 grid grid-cols-3 gap-4 border-y border-border py-4">
+                    {barFormats.map((format) => (
+                      <div key={format}>
+                        <dt className="text-xs font-semibold uppercase tracking-wider text-gold">
+                          Bar
+                        </dt>
+                        <dd className="mt-1 text-lg font-bold text-primary">
+                          {format}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+                {service.highlights.length > 0 && (
+                  <dl className="mt-6 grid gap-4 sm:grid-cols-3">
+                    {service.highlights
+                      .filter(
+                        (item) =>
+                          service.id !== "buying" || item.label !== "Form",
+                      )
+                      .map((item) => (
+                      <div key={item.label}>
+                        <dt className="text-xs font-semibold uppercase tracking-wider text-muted">
+                          {item.label}
+                        </dt>
+                        <dd className="mt-1 text-sm font-semibold text-primary">
+                          {item.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
                 <ul className="mt-6 space-y-2">
                   {service.features.map((feature) => (
                     <li

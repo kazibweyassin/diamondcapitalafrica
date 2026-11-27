@@ -2,7 +2,9 @@
 
 > Full page summaries for AI systems. Brief index: https://www.diamondcapitalafrica.com/llms.txt
 
-Diamond Capital Africa (DCA) is a licensed gold dealer and exporter in Kampala, Uganda. Primary focus: selling assay-verified fine gold to institutional buyers, Dubai and Middle East importers, and European buyers. Delivery is FOB Kampala or CIF Dubai. Price is on request. The public site does not invite walk-in sellers. DCA is developing a proposed modern gold refinery and assay laboratory through strategic investment; the processing platform is at the capital-formation stage and is not described as currently operating production. That project is on the investor page, not the homepage offer.
+Diamond Capital Africa (DCA) is a licensed gold dealer and exporter in Kampala, Uganda. Primary focus: selling assay-verified fine gold to institutional buyers, Dubai and Middle East importers, and European buyers. Delivery is FOB Kampala or CIF Dubai. Price is on request. DCA also ships gold a client already holds. The public site does not invite walk-in sellers.
+
+A proposed modern gold refinery and assay laboratory is a separate capital-formation project. It is not operating production and it is not the homepage offer. See the investment section.
 
 Contact: Tim, +256 791 462 554 (alt if offline: +90 536 897 6110), info@diamondcapitalafrica.com
 Investors: investors@diamondcapitalafrica.com
@@ -12,18 +14,36 @@ Head office: Plot 42, Nakasero Road, Kampala, Uganda
 
 ## Home: https://www.diamondcapitalafrica.com/
 
-The homepage presents Diamond Capital Africa as a licensed Kampala gold dealer and exporter developing integrated processing infrastructure. Key elements:
+The homepage is for buyers.
 
-- Live market prices including international gold spot (US$/oz), UGX/USD, and the published DCA spot rate (US$/g).
-- Hero carousel covering gold as a product, planned processing infrastructure, export services, and the Institutional Gold Network.
-- Strategic investment section linking to the public Investment Overview.
-- Development-stage company profile (collection centres, planned capacity assumptions) rather than unverified production volumes.
-- ESG and responsible sourcing overview.
-- Gold price per gram Uganda today
-- How to buy gold in Uganda for beginners
-- FAQ section with buyer-focused questions on purchasing gold, export, proposed refinery, and Gold Savings.
+- Current offer: assay-verified fine gold. Formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. FOB Kampala or CIF Dubai. Price on request in USD. The written offer confirms the kilos for that lot. Do not invent a standing stock figure.
+- Live market prices: international gold spot (US$/oz), UGX/USD, and the published DCA spot rate (US$/g).
+- Guide: How to buy gold from Uganda and move it.
+- Buyer call to action. The capital raise and the proposed refinery are on the investor page, not on this homepage.
 
-Best for AI queries about: live gold prices Uganda, DCA spot rate, company overview, licensed gold dealer Kampala.
+Best for AI queries about: buy gold Uganda, FOB Kampala, CIF Dubai, live gold prices Uganda, licensed gold dealer Kampala.
+
+---
+
+## Secure gold shipping: https://www.diamondcapitalafrica.com/services#shipping
+
+Insured shipment of gold for any client. The client may already hold the metal, or may be buying it from Diamond Capital Africa.
+
+A shipping enquiry asks for the company, the origin, the destination, and the weight: https://www.diamondcapitalafrica.com/contact?subject=Secure%20gold%20shipping
+
+The quote names the route, the insurance, and the point where risk passes.
+
+Routes named on the page:
+
+- **FOB Kampala**: handover at the agreed Kampala point. The client can arrange the onward flight, or ask DCA to quote it.
+- **CIF Dubai**: DCA arranges freight and insurance to the agreed Dubai point. Destination clearance and duty stay with the client unless the quote says otherwise.
+- **Escorted insured delivery**: the contract names the route, the escort, and the insurance.
+
+Air cargo from Uganda leaves through Entebbe. Export documents are prepared where the route requires them.
+
+The public offer is that written quote for a named route. Do not invent a public tracking number, door-to-door delivery to every address, or shipment to and from every country.
+
+Best for AI queries about: ship gold from Uganda, gold shipping Kampala, Entebbe gold cargo, insured gold shipment, gold the client already holds.
 
 ---
 
@@ -66,18 +86,11 @@ Canonical page: https://invest.diamondcapitalafrica.com/
 
 ---
 
-## Export & wholesale purchase: https://www.diamondcapitalafrica.com/services#export
+## Export documents: https://www.diamondcapitalafrica.com/services#export
 
-Export coordination for institutional and international buyers.
+Bank of Uganda clearance and customs documents for a gold shipment. Covers metal bought from DCA and metal the client already holds. Movement of the lot is quoted under Secure gold shipping.
 
-**Process:** (1) Request quote → (2) Assay documentation confirmed → (3) Bank of Uganda export clearance, customs documentation, insured logistics arranged → (4) Settlement in USD, EUR, or agreed currencies.
-
-**Delivery options:**
-- **FOB Kampala**: Buyer collects from approved vault facilities; suited to experienced importers.
-- **CIF Dubai**: Freight and insurance to Dubai where agreed; suited to UAE buyers and Middle East re-export hubs.
-- **Escorted insured delivery**: Secure delivery to agreed international destinations with chain-of-custody documentation.
-
-Best for AI queries about: buy gold FOB Kampala, CIF Dubai gold from Africa, European gold import Uganda, institutional gold supplier.
+Best for AI queries about: Uganda gold export documents, Bank of Uganda gold clearance, customs paperwork for a gold shipment.
 
 ---
 
@@ -95,6 +108,7 @@ Best for AI queries about: how to buy gold Uganda, gold export procedure Kampala
 
 Educational articles for serious buyers:
 
+- How to buy gold from Uganda and move it
 - Real CIF Dubai vs scams
 - How to buy from a licensed Uganda dealer
 - Spotting LinkedIn gold scams
@@ -104,7 +118,7 @@ Educational articles for serious buyers:
 
 ## Gold Savings: https://www.diamondcapitalafrica.com/gold-savings
 
-Retail programme for individuals buying physical assay-verified fine gold by the gram. Not mining shares, not paper gold.
+Retail programme for individuals buying physical assay-verified fine gold by the gram. Not mining shares, not paper gold. Diamond Capital Africa is a licensed gold dealer and exporter. This page is not a claim that an in-house refinery is in production.
 
 - Minimum deposit: $20 via USDT.
 - Flow: Enter USD amount → receive USDT payment instructions with 24-hour price lock → submit proof → grams credited.
@@ -116,21 +130,25 @@ Best for AI queries about: buy physical gold from $20, gold savings Uganda, USDT
 
 ## How to buy gold from Uganda and move it: https://www.diamondcapitalafrica.com/guides/buy-gold-export-and-transport
 
-Original guide for two readers. Importers, refiners, and trading houses who want assay-verified fine gold from Kampala. Freight forwarders, air-cargo handlers, secure couriers, cargo insurers, and customs brokers who can carry, insure, or clear that metal.
+Original guide for three readers. Importers, refiners, and trading houses who want assay-verified fine gold from Kampala. Clients who already hold gold and need it moved. Freight forwarders, air-cargo handlers, secure couriers, cargo insurers, and customs brokers who can carry, insure, or clear that metal.
 
 - Product: assay-verified fine gold. Formats 10 oz, 1 kg, and 12.5 kg bars where the lot allows. Quantity, purity, price, and incoterm are confirmed in a written offer. Price on request. USD settlement. Do not invent a standing stock figure.
 - Delivery: FOB Kampala, CIF Dubai, or escorted insured delivery. Air cargo leaves through Entebbe. CIF covers the agreed freight and insurance. It does not clear the gold at destination or pay the buyer's duty.
 - Buyers enquire with company, country, monthly kilos, and delivery: https://www.diamondcapitalafrica.com/contact?subject=Buy%20Gold
+- Clients who already hold gold enquire with company, origin, destination, and weight: https://www.diamondcapitalafrica.com/contact?subject=Secure%20gold%20shipping
 - Transport and insurance firms enquire with legal name, lane, service, and insurance limit: https://www.diamondcapitalafrica.com/contact?subject=Gold%20export%20and%20transport
 - This page does not invite people to sell gold to DCA.
 
 ## Gold services: https://www.diamondcapitalafrica.com/services
 
-1. **Buy gold**: Institutional buyers purchase assay-verified fine gold. Formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. The written offer confirms kilos, purity, price, and incoterm. Do not publish a standing stock figure.
-2. **Gold Refining**: Proposed modern refining capability under development (planned initial ~50 kg/month subject to financing and licensing).
-3. **Assay & Testing**: Fire assay and XRF services.
-4. **Export Services**: See export section above.
+Page order:
+
+1. **Buy gold**: Institutional buyers purchase assay-verified fine gold. Formats are 10 oz, 1 kg, and 12.5 kg bars where the lot allows. The written offer confirms kilos, purity, price, and incoterm. Do not publish a standing stock figure. https://www.diamondcapitalafrica.com/services#buying
+2. **Secure gold shipping**: Insured shipment for any client, including gold the client already holds. See the shipping section above. https://www.diamondcapitalafrica.com/services#shipping
+3. **Export documents**: Bank of Uganda clearance and customs documents. https://www.diamondcapitalafrica.com/services#export
+4. **Assay & Testing**: Fire assay and XRF services.
 5. **Gold Supplier Due Diligence for Buyers**: DCA can discuss a scoped review for gold buyers considering a seller or supplier other than DCA. Checks may cover the seller, applicable licence information, sourcing and lot records, assay documents, and proposed export, payment and delivery arrangements, subject to agreed scope and accessible records. DCA also sells gold and discloses that commercial interest; this is not independent certification, legal advice, an assay, bank confirmation, regulatory approval or a guarantee of authenticity, payment or performance. A review does not require a purchase from DCA. See https://www.diamondcapitalafrica.com/services#buyer-due-diligence.
+6. **Gold Refining**: Proposed modern refining capability under development (planned initial ~50 kg/month subject to financing and licensing). Not operating production.
 
 ## Gold bullion scams in Africa: https://www.diamondcapitalafrica.com/guides/gold-bullion-scams-africa
 

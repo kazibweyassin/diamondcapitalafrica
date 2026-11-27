@@ -6,7 +6,8 @@ export interface FaqItem {
 }
 
 export function buildGoldFaqs(): FaqItem[] {
-  const exportUrl = absoluteUrl("/services#export");
+  const buyUrl = absoluteUrl("/services#buying");
+  const shipUrl = absoluteUrl("/services#shipping");
   const savingsUrl = absoluteUrl("/gold-savings");
   const investUrl = absoluteUrl("/investors/investment-opportunity");
   const homeUrl = absoluteUrl("/");
@@ -15,11 +16,11 @@ export function buildGoldFaqs(): FaqItem[] {
     {
       question: "What does Diamond Capital Africa do?",
       answer:
-        "Diamond Capital Africa is a licensed gold dealer and exporter headquartered at Plot 42, Nakasero Road, Kampala, Uganda. We sell assay-verified fine gold to institutional buyers, with FOB Kampala or CIF Dubai delivery. The written offer states quantity, purity, price, and incoterm.",
+        "Diamond Capital Africa is a licensed gold dealer and exporter headquartered at Plot 42, Nakasero Road, Kampala, Uganda. We sell assay-verified fine gold to institutional buyers, with FOB Kampala or CIF Dubai delivery. The written offer states quantity, purity, price, and incoterm. We also ship gold a client already holds. The shipping quote names the route, the insurance, and the point where risk passes.",
     },
     {
       question: "Where can I buy gold in Uganda?",
-      answer: `Diamond Capital Africa works with institutional buyers, international importers, and individual savers. Wholesale buyers can enquire at ${exportUrl} for FOB Kampala, CIF Dubai, or insured delivery arrangements. Individuals can start from $20 via our Gold Savings programme at ${savingsUrl}.`,
+      answer: `Diamond Capital Africa works with institutional buyers, international importers, and individual savers. Wholesale buyers can request a written offer at ${buyUrl}. Delivery is FOB Kampala or CIF Dubai. Individuals can start from $20 via our Gold Savings programme at ${savingsUrl}.`,
     },
     {
       question: "Who sells gold bars in Uganda?",
@@ -28,7 +29,11 @@ export function buildGoldFaqs(): FaqItem[] {
     },
     {
       question: "Can I buy gold from Uganda for delivery to Dubai or Europe?",
-      answer: `Yes, subject to availability, KYC and definitive agreements. Diamond Capital Africa offers CIF Dubai for Middle East importers, FOB Kampala for buyer-arranged collection, and escorted insured delivery options to Europe and other destinations with Bank of Uganda clearance and OECD-aligned documentation where required. Enquire at ${exportUrl}.`,
+      answer: `Yes, subject to availability, KYC and definitive agreements. Diamond Capital Africa offers CIF Dubai for Middle East importers, FOB Kampala for buyer-arranged collection, and escorted insured delivery where the contract names the route. Bank of Uganda clearance and customs documents are prepared where the shipment requires them. Buyers enquire at ${buyUrl}. Shipping for a lot you already hold starts at ${shipUrl}.`,
+    },
+    {
+      question: "Can Diamond Capital Africa ship gold I already hold?",
+      answer: `Yes. Secure gold shipping is open to any client. Tell us where the metal is, where it needs to go, and the weight. The quote names the route, the insurance, and the point where risk passes. Routes include FOB Kampala, CIF Dubai, and escorted insured delivery. Air cargo from Uganda leaves through Entebbe. Start at ${shipUrl}.`,
     },
     {
       question: "Who is a licensed gold dealer in Uganda?",
@@ -46,8 +51,7 @@ export function buildGoldFaqs(): FaqItem[] {
     },
     {
       question: "How does gold export work in East Africa?",
-      answer:
-        "Diamond Capital Africa coordinates export processes covering assay documentation, Bank of Uganda clearance, customs paperwork, secure logistics, and delivery with auditable supply-chain records for verified counterparties.",
+      answer: `Diamond Capital Africa prepares assay documentation, Bank of Uganda clearance, and customs paperwork for a gold shipment. Movement of the metal, including gold the client already holds, is quoted as secure gold shipping at ${shipUrl}. The quote names the route, the insurance, and the point where risk passes. Air cargo from Uganda leaves through Entebbe.`,
     },
     {
       question: "Can I save in gold with Diamond Capital Africa?",
@@ -65,7 +69,7 @@ export function buildGoldFaqs(): FaqItem[] {
     },
     {
       question: "How can buyers contact Diamond Capital Africa?",
-      answer: `Contact Tim at +256 791 462 554 or email info@diamondcapitalafrica.com. Visit ${homeUrl} for live market prices, export enquiries, Gold Savings, and the strategic investment opportunity at ${investUrl}.`,
+      answer: `Contact Tim at +256 791 462 554 or email info@diamondcapitalafrica.com. Buyers can request a written offer from ${homeUrl}. Shipping enquiries start at ${shipUrl}.`,
     },
   ];
 }

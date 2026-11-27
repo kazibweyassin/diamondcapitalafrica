@@ -5,7 +5,7 @@ export const company = {
   shortName: "Diamond Capital",
   tagline: "Assay-verified gold. FOB Kampala and CIF Dubai.",
   description:
-    "Licensed gold dealer and exporter in Kampala, Uganda. Diamond Capital Africa sells assay-verified fine gold to institutional buyers, with FOB Kampala or CIF Dubai delivery. Price on request.",
+    "Licensed gold dealer and exporter in Kampala, Uganda. Sells assay-verified fine gold, FOB Kampala or CIF Dubai, price on request. Ships gold a client already holds.",
   purpose:
     "Our purpose is to advance Africa's formal gold economy with integrity—connecting verified upstream production to institutional markets while developing modern processing infrastructure.",
   contactName: "Tim",
@@ -55,6 +55,7 @@ export const companyFacts = {
   primaryActivities: [
     "Sale of assay-verified fine gold to institutional buyers",
     "FOB Kampala and CIF Dubai delivery, where agreed",
+    "Insured shipment of gold a client already holds, or gold bought from Diamond Capital Africa",
     "Assay documentation and export clearance for the buyer",
     "Written offers with quantity, purity, price, and incoterm",
   ],
@@ -471,7 +472,7 @@ export const services = [
     shortTitle: "Shipping",
     tagline: "Insured gold shipment for any client",
     description:
-      "Ship gold you already hold, or gold you buy from Diamond Capital Africa. Tell us where the metal is, where it needs to go, and the weight. The quote names the route, the insurance, and the point where risk passes. Air cargo from Uganda leaves through Entebbe.",
+      "Ship gold you already hold, or gold you buy from Diamond Capital Africa. Kampala and Arua handle receiving, checks, and vaulting for export lots. Tell us where the metal is, where it needs to go, and the weight. The quote names the route, the insurance, and the point where risk passes. Air cargo from Uganda leaves through Entebbe.",
     image: images.services.export,
     highlights: [
       { label: "From", value: "Kampala / Entebbe" },
