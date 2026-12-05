@@ -13,6 +13,7 @@ import {
   tantalumIntro,
   tantalumSections,
   tantalumWhatsAppHref,
+  tantalumWhatsAppText,
   tantalumWhatsAppTextZh,
   tantalumZh,
   tantalumZhPath,
@@ -44,19 +45,20 @@ export default function TantalumLanding({ lang }: { lang: "en" | "zh" }) {
         whatsappCta: tantalumZh.whatsappCta,
       }
     : {
-        eyebrow: "Critical minerals enquiry desk",
-        h1: "Tantalum and coltan from Kampala",
-        lede: "Responsible 3TG enquiries for documented concentrate or metal. Gold remains the principal product. This is not a standing stock list.",
-        introTitle: "A second mineral line, on written terms",
+        eyebrow: "Tantalum from Kampala",
+        h1: "Source tantalum and coltan from Kampala",
+        lede: "Processors and trading houses request concentrate or metal with origin records, assay, and written terms. Chinese-language quotes available.",
+        introTitle: "Great Lakes supply, quoted in Kampala",
         intro: tantalumIntro,
         highlights: tantalumHighlights,
-        enquiryTitle: "Send a tantalum enquiry",
+        enquiryTitle: "Request a quote",
         enquiryBody: `Contact ${company.contactName} with your company, country, product form, monthly volume, and destination. Simplified Chinese is available.`,
-        cta: "Enquire about tantalum",
+        cta: "Request a quote",
         ctaHref: tantalumEnquiryPath,
-        statusLabel: "Status",
+        statusLabel: "How we work",
         statusBody:
-          "This page is an enquiry desk. It is not a catalogue of standing tantalum stock, and it does not imply that a gold dealer licence covers coltan. A lot proceeds only under the applicable Uganda mineral dealer and export permits, with origin and chain-of-custody records the buyer can review.",
+          "Every lot is quoted in writing: grade, quantity, price basis, delivery, and the origin, permit and assay file. The contract names the mineral covered by the Uganda permits.",
+        whatsappCta: "WhatsApp a quote request",
         sections: tantalumSections,
         faqs: tantalumFaqs,
         faqTitle: "Frequently asked questions",
@@ -72,12 +74,12 @@ export default function TantalumLanding({ lang }: { lang: "en" | "zh" }) {
         ],
         switchHref: tantalumZhPath,
         switchLabel: "中文",
-        whatsappCta: null as string | null,
       };
 
-  const whatsappHref = zh
-    ? tantalumWhatsAppHref(company.phoneTel, tantalumWhatsAppTextZh)
-    : null;
+  const whatsappHref = tantalumWhatsAppHref(
+    company.phoneTel,
+    zh ? tantalumWhatsAppTextZh : tantalumWhatsAppText,
+  );
 
   return (
     <div lang={zh ? "zh-CN" : "en"}>

@@ -27,14 +27,14 @@ const staticPages: SearchResult[] = [
     title: "Tantalum and coltan",
     href: "/tantalum",
     excerpt:
-      "Enquiry desk for responsible tantalum and coltan from Kampala. OECD-aligned 3TG due diligence. Not a standing stock catalogue. China buyers welcome.",
+      "Source tantalum and coltan from Kampala. Concentrate or metal, written quotes, OECD-aligned origin records. Chinese-language desk for China buyers.",
     category: "Services",
   },
   {
     title: "乌干达钽矿与钶钽铁矿询盘",
     href: "/tantalum/zh",
     excerpt:
-      "坎帕拉钽矿、钽铌精矿、钶钽铁矿中文询盘。需产地文件与3TG尽职调查。非现货库存。面向中国采购商。",
+      "从坎帕拉采购钽矿、钽铌精矿或钶钽铁矿。书面报价，产地与化验文件随货。面向中国采购商。",
     category: "Services",
   },
   {

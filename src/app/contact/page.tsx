@@ -562,7 +562,7 @@ function ContactForm({ chinese }: { chinese: boolean }) {
           : purchaseSubjects.has(form.subject)
             ? "Request an offer"
             : tantalumSubjects.has(form.subject)
-              ? zh?.submit ?? "Send tantalum enquiry"
+              ? zh?.submit ?? "Request a quote"
               : shippingSubjects.has(form.subject)
                 ? "Request a shipping quote"
                 : "Send Enquiry"}

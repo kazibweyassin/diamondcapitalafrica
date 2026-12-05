@@ -488,7 +488,7 @@ export function investmentOpportunityJsonLd() {
   };
 }
 
-/** Structured data for the public tantalum enquiry page. Enquiry desk, not inventory. */
+/** Structured data for the public tantalum supply pages. Quotes on documented lots. */
 export function tantalumJsonLd(lang: "en" | "zh" = "en") {
   const zh = lang === "zh";
   const pagePath = zh ? tantalumZhPath : "/tantalum";
@@ -506,11 +506,11 @@ export function tantalumJsonLd(lang: "en" | "zh" = "en") {
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name: zh
-          ? `坎帕拉钽矿与钶钽铁矿询盘 | ${company.name}`
-          : `Tantalum and coltan from Kampala | ${company.name}`,
+          ? `从坎帕拉采购钽矿与钶钽铁矿 | ${company.name}`
+          : `Source tantalum and coltan from Kampala | ${company.name}`,
         description: zh
-          ? "钽矿与钶钽铁矿询盘窗口。需产地文件与3TG尽职调查。非现货库存。黄金仍是主业。"
-          : "Enquiry desk for responsible tantalum and coltan. OECD-aligned 3TG due diligence. Not a standing stock catalogue. Gold remains the principal product.",
+          ? "从坎帕拉采购钽矿与钶钽铁矿。书面报价，产地与化验文件随货。支持简体中文。"
+          : "Source tantalum and coltan from Kampala. Concentrate or metal, written quotes, OECD-aligned origin records. Chinese-language desk for China buyers.",
         isPartOf: { "@id": `${siteUrl}/#website` },
         inLanguage: zh ? "zh-CN" : "en-UG",
         about: [
@@ -551,13 +551,13 @@ export function tantalumJsonLd(lang: "en" | "zh" = "en") {
       {
         "@type": "Service",
         "@id": `${pageUrl}#service`,
-        name: zh ? "钽矿与钶钽铁矿询盘" : "Tantalum and coltan enquiries",
+        name: zh ? "钽矿与钶钽铁矿供应" : "Tantalum and coltan supply",
         serviceType: zh
-          ? "负责任钽矿与钶钽铁矿询盘窗口"
-          : "Responsible tantalum and coltan enquiry desk",
+          ? "坎帕拉钽矿与钶钽铁矿书面报价"
+          : "Tantalum and coltan supply from Kampala",
         description: zh
-          ? "从坎帕拉提交有产地文件的钽铌精矿或钽金属询盘。档案无法核验即无报价。非现货库存。"
-          : "Written enquiries for documented coltan concentrate or tantalum metal from Kampala. A lot is discussed only when origin, licence and assay records can support an offer. Not standing inventory.",
+          ? "从坎帕拉为冶炼厂和贸易商提供钽铌精矿或钽金属书面报价。产地、许可与化验文件随货。"
+          : "Written quotes from Kampala for documented coltan concentrate or tantalum metal. Origin, permit and assay records travel with the lot.",
         url: pageUrl,
         inLanguage: zh ? "zh-CN" : "en-UG",
         provider: {
@@ -569,7 +569,7 @@ export function tantalumJsonLd(lang: "en" | "zh" = "en") {
         termsOfService: pageUrl,
         potentialAction: {
           "@type": "CommunicateAction",
-          name: zh ? "提交钽矿询盘" : "Send a tantalum enquiry",
+          name: zh ? "索取钽矿报价" : "Request a tantalum quote",
           target: absoluteUrl(zh ? tantalumEnquiryPathZh : tantalumEnquiryPath),
         },
         subjectOf: {

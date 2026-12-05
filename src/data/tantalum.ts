@@ -31,9 +31,9 @@ export const tantalumProductOptionsZh = [
 export const tantalumHeroImage = images.esg.sourcing;
 
 export const tantalumPageMeta = {
-  title: "Tantalum & Coltan Uganda | Responsible 3TG Enquiries",
+  title: "Tantalum & Coltan Uganda | Kampala Supply for Processors",
   description:
-    "Enquire about responsible tantalum and coltan from Kampala. OECD-aligned 3TG due diligence, origin records, and written terms. Not a standing stock catalogue. Diamond Capital Africa.",
+    "Source tantalum and coltan from Kampala. Concentrate or metal, written quotes, OECD-aligned origin records. Chinese-language desk for China buyers. Diamond Capital Africa.",
   path: "/tantalum",
   keywords: [
     "buy tantalum Uganda",
@@ -54,9 +54,9 @@ export const tantalumPageMeta = {
 };
 
 export const tantalumZhPageMeta = {
-  title: "乌干达钽矿与钶钽铁矿询盘 | 坎帕拉负责任3TG采购",
+  title: "乌干达钽矿与钶钽铁矿 | 坎帕拉供应中国采购商",
   description:
-    "从乌干达坎帕拉提交钽矿、钽铌精矿或钶钽铁矿询盘。需产地文件与尽职调查，书面条款报价。非现货库存目录。Diamond Capital Africa。",
+    "从乌干达坎帕拉采购钽矿、钽铌精矿或钶钽铁矿。书面报价，产地与化验文件齐全，支持简体中文。Diamond Capital Africa。",
   path: tantalumZhPath,
   keywords: [
     "乌干达钽矿",
@@ -75,189 +75,179 @@ export const tantalumZhPageMeta = {
 };
 
 export const tantalumIntro =
-  "Tantalum is a critical industrial metal. Most of it starts as coltan — columbite-tantalite ore — mined in the Great Lakes region and sold as concentrate graded on contained Ta₂O₅. Diamond Capital Africa's principal product remains assay-verified gold. This page is an enquiry desk for processors, trading houses and manufacturers that need documented tantalum or coltan, not a catalogue of standing stock.";
+  "Tantalum is a critical industrial metal. Most of it starts as coltan — columbite-tantalite from the Great Lakes region — and trades as concentrate graded on contained Ta₂O₅. Diamond Capital Africa quotes documented lots from Kampala for processors, trading houses and manufacturers. Every offer is written: material, grade, quantity, price basis, and delivery.";
 
 export const tantalumHighlights = [
-  "Enquiry only: no online inventory, no published tonne figure, no spot ticker",
-  "Coltan concentrate or tantalum metal, described in writing before anyone travels or pays",
-  "OECD Due Diligence for 3TG minerals, origin records, and chain of custody",
-  "A lot moves only under the applicable Uganda mineral dealer and export permits",
-  "Gold savings, the gold network, and the proposed gold refinery stay gold-only",
+  "Written quotes for coltan concentrate or tantalum metal",
+  "Grade, quantity, price basis, and delivery named in the offer",
+  "OECD 3TG due diligence, origin records, and assay with the lot",
+  "Kampala desk on the Great Lakes supply corridor",
+  "Simplified Chinese for China processors and trading houses",
 ];
 
 export const tantalumSections = [
   {
     id: "what-we-do",
-    title: "What this desk does",
-    body: "Send the company, country, product form, monthly volume, and destination. Diamond Capital Africa replies when a documented lot can be discussed. The written terms name the material, the grade or assay basis, the quantity, the price basis, and the delivery point. If the file cannot support origin and licence checks, there is no offer.",
+    title: "How to request supply",
+    body: "Send your company, country, product form, monthly volume, and destination. Diamond Capital Africa replies with written terms: the material, the grade or assay basis, the quantity, the price basis, and the delivery point. Quotes are prepared against lots that carry origin, licence, and assay records.",
   },
   {
     id: "coltan-vs-tantalum",
-    title: "Coltan and tantalum are not the same product",
-    body: "Coltan is the ore. Buyers usually purchase tantalite concentrate and pay on contained tantalum pentoxide (Ta₂O₅), with niobium reported alongside. Tantalum metal, powder and mill products sit further down the chain, after a processor that can meet Responsible Minerals Assurance Process (RMAP) expectations. Name the form you actually take. A request for “coltan bars” or a gold-style kilo price is not a workable specification.",
+    title: "Concentrate or metal",
+    body: "Coltan is the ore. Most first-step buyers take tantalite concentrate and pay on contained tantalum pentoxide (Ta₂O₅), with niobium reported alongside. Tantalum metal, powder and mill products sit further down the chain, after a processor that can meet Responsible Minerals Assurance Process (RMAP) expectations. Tell us the form you take and, if you have it, the Ta₂O₅ range. We quote to that specification.",
   },
   {
     id: "east-africa",
-    title: "Why East Africa is on the map",
-    body: "The Democratic Republic of the Congo supplies about half of world mine output of tantalum. Rwanda, Nigeria and Brazil follow. Uganda is a licensed trading jurisdiction on that corridor, with the International Conference on the Great Lakes Region (ICGLR) Regional Certification Mechanism written into the Mining and Minerals Act 2022. That geography is why due diligence is the product, not a footnote. It is also why this site does not treat Uganda as a substitute origin stamp for undocumented ore.",
+    title: "Why source through Kampala",
+    body: "The Democratic Republic of the Congo supplies about half of world mine output of tantalum. Rwanda, Nigeria and Brazil follow. Uganda is a licensed trading jurisdiction on that corridor. The Mining and Minerals Act 2022 incorporates the ICGLR Regional Certification Mechanism. We use that geography to put a documented lot in front of a buyer: origin, permits, and chain of custody on the file.",
   },
   {
     id: "china",
-    title: "China buyers",
-    body: "China is a leading importer of tantalite concentrate. Processors and trading houses in China can enquire in Simplified Chinese. Name the product form, Ta₂O₅ range if you have one, monthly volume, and destination port. CIF China or FOB Kampala is discussed in the written terms. Origin, licence and assay records still have to stand up to a third-party check. A Kampala address is not a Chinese-customs origin.",
+    title: "For China buyers",
+    body: "China is a leading importer of tantalite concentrate. Processors, capacitor-chain buyers and trading houses can work with us in Simplified Chinese. Send product form, Ta₂O₅ range if you have one, monthly volume, and destination port. FOB Kampala or CIF China is set in the written terms, with origin, licence and assay records prepared for your compliance team.",
   },
   {
     id: "due-diligence",
-    title: "What has to be on the file",
-    body: "A serious 3TG file identifies the supplier, the mine or washing site where records exist, the transport legs, and the export permits. OECD Annex II red flags — conflict finance, child labour, forced labour, bribery, and fraudulent documentation — stop the lot. ICGLR certificates, chain-of-custody logs, and an assay that matches the bags or drums belong with the offer. A photograph of a certificate is not the file.",
+    title: "Documentation with the lot",
+    body: "Each offer is built for a buyer who has to pass OECD 3TG, ICGLR and customer RMAP checks. The file identifies the supplier, the mine or washing site where records exist, the transport legs, and the export permits. ICGLR certificates, chain-of-custody logs, and an assay matched to the bags or drums travel with the lot. That package is the commercial product.",
   },
   {
-    id: "not-gold",
-    title: "This is not the gold desk",
-    body: "Gold trades as assay-verified bars, FOB Kampala or CIF Dubai, with a published spot. Tantalum does not. Concentrate is industrial cargo. Pricing follows Ta₂O₅ content and the contract, not the gold ticker. The proposed Kampala gold refinery and assay laboratory are gold projects. They do not process coltan. Gold Savings and the institutional gold network are unchanged.",
+    id: "pricing",
+    title: "How tantalum is quoted",
+    body: "Tantalum is industrial cargo. Price follows contained Ta₂O₅ and the contract, on written terms. Delivery is named in the same offer. Gold remains a separate line — assay-verified bars, FOB Kampala or CIF Dubai — and the planned gold refinery is a gold project. This desk is for concentrate and metal.",
   },
 ] as const;
 
 export const tantalumFaqs = [
   {
-    question: "Does Diamond Capital Africa sell tantalum from stock?",
+    question: "How do I buy tantalum from Diamond Capital Africa?",
     answer:
-      "No. The tantalum page is an enquiry desk. There is no standing online catalogue and no published stock figure. A lot is discussed only when origin, licence and assay records can support a written offer.",
+      "Send your company, country, product form, monthly volume, and destination. We reply with a written quote: material, grade, quantity, price basis, and delivery. Terms are confirmed in that writing.",
   },
   {
-    question: "What is the difference between coltan and tantalum?",
+    question: "What can I request — concentrate or metal?",
     answer:
-      "Coltan is columbite-tantalite ore. Tantalum is the metal extracted from it. Most first-step buyers take tantalite concentrate graded on Ta₂O₅. Capacitor and alloy users take metal or powder from a downstream processor.",
+      "Both. Most first-step lots are tantalite concentrate graded on Ta₂O₅. Capacitor and alloy users can request metal or powder. Name the form you take so we can quote to it.",
   },
   {
-    question: "Is a gold dealer licence enough to export coltan?",
+    question: "What documentation comes with a lot?",
     answer:
-      "No. Uganda mineral dealer and export permits are specific to the mineral. Diamond Capital Africa will only transact tantalum or coltan under the permits that name that mineral. Buyers should confirm licence details on the Uganda Mining Cadastre.",
+      "Origin records, Uganda mineral permits for the mineral named in the contract, assay, and chain of custody aligned with OECD 3TG and ICGLR practice. Buyers can review the file with the offer.",
   },
   {
-    question: "Will the proposed gold refinery process tantalum?",
+    question: "Do you work with China buyers in Chinese?",
     answer:
-      "No. The planned Kampala facility is a gold refinery and assay laboratory. Tantalum processing is a different plant and is not part of that project.",
+      "Yes. Use the Simplified Chinese page. Send company, country, product form, monthly volume, and destination port. We quote in writing, including FOB Kampala or CIF China where agreed.",
   },
   {
-    question: "Can Chinese buyers enquire in Chinese?",
+    question: "How is the price set?",
     answer:
-      "Yes. Use the Simplified Chinese page and send company, country, product form, monthly volume, and destination. Commercial terms are still confirmed in writing. Gold remains the principal product.",
+      "On contained Ta₂O₅ and the contract, in a written offer. There is no gold-style public ticker for this metal. Freight and delivery are named in the same terms.",
   },
   {
-    question: "What should a first enquiry include?",
+    question: "What should the first message include?",
     answer:
-      "Company name, country, product form (concentrate, metal, or other), monthly volume, destination, and the origin or certification standard you can accept. Leave passport copies and bank instruments out of the first message.",
-  },
-  {
-    question: "Does this change the gold business?",
-    answer:
-      "No. Assay-verified gold remains the principal product. Gold Savings, the gold network, bar formats, and the gold market ticker are unchanged.",
+      "Company name, country, product form, monthly volume, destination, and the Ta₂O₅ range or certification standard you buy to. KYC documents follow once the lot is scoped.",
   },
 ];
 
 export const tantalumWhatsAppText =
-  "Hello, I want to enquire about tantalum / coltan. My company, country, product form, monthly volume, and destination:";
+  "Hello, I want to request a tantalum / coltan quote. My company, country, product form, monthly volume, and destination:";
 
 export const tantalumWhatsAppTextZh =
-  "您好，我想咨询钽矿/钶钽铁矿。公司、国家、产品形态、月采购量、目的地如下：";
+  "您好，我想询价钽矿/钶钽铁矿。公司、国家、产品形态、月采购量、目的地如下：";
 
 export function tantalumWhatsAppHref(tel: string, text: string) {
   return `https://wa.me/${tel.replace(/\D/g, "")}?text=${encodeURIComponent(text)}`;
 }
 
 export const tantalumZh = {
-  eyebrow: "关键矿产询盘窗口",
-  h1: "坎帕拉钽矿与钶钽铁矿询盘",
-  lede: "面向有产地文件的钽铌精矿或钽金属询盘。黄金仍是主业。本页不是现货库存目录。",
-  introTitle: "第二矿种，书面条款",
+  eyebrow: "坎帕拉钽矿供应",
+  h1: "从坎帕拉采购钽矿与钶钽铁矿",
+  lede: "面向冶炼厂、贸易商和制造商的钽铌精矿或钽金属。书面报价，产地与化验文件随货。支持简体中文。",
+  introTitle: "大湖地区钽矿，坎帕拉成交",
   intro:
-    "钽是关键工业金属。多数货源来自大湖地区的钶钽铁矿，以含五氧化二钽（Ta₂O₅）计价的精矿成交。Diamond Capital Africa 的主业仍是经化验的黄金。本页供冶炼加工企业、贸易商和制造商提交可核验的钽或钶钽铁矿询盘，不是现货目录。",
+    "钽是关键工业金属。多数货源来自大湖地区的钶钽铁矿，以含五氧化二钽（Ta₂O₅）计价的精矿成交。Diamond Capital Africa 从坎帕拉为加工企业和贸易商出具书面报价：物料、品位、数量、价格基准和交货方式一次写明。",
   highlights: [
-    "仅接受询盘：无在线库存、无公布吨位、无现货行情",
-    "钽铌精矿或钽金属须在书面条款中写明，然后才谈出行或付款",
-    "遵循经合组织3TG（锡、钽、钨、金）尽职调查、产地文件与监管链",
-    "只有在乌干达相应矿产经销与出口许可覆盖该矿种时，货批才能推进",
-    "黄金储蓄、黄金网络和拟建黄金精炼厂仍只做黄金",
+    "钽铌精矿或钽金属，书面报价",
+    "品位、数量、价格基准和交货写入合同条款",
+    "经合组织3TG尽职调查、产地文件与化验随货",
+    "坎帕拉窗口，对接大湖地区供应走廊",
+    "中国采购商可用简体中文询价",
   ],
-  enquiryTitle: "提交钽矿询盘",
+  enquiryTitle: "索取报价",
   enquiryBody:
-    "请向 Tim 提供公司、国家、产品形态、月采购量和目的地。可用简体中文。",
-  cta: "提交中文询盘",
-  whatsappCta: "WhatsApp 中文咨询",
-  statusLabel: "说明",
+    "请向 Tim 提供公司、国家、产品形态、月采购量和目的地。支持简体中文。",
+  cta: "立即询价",
+  whatsappCta: "WhatsApp 询价",
+  statusLabel: "成交方式",
   statusBody:
-    "本页是询盘窗口，不是钽现货目录，也不表示黄金经销许可自动覆盖钶钽铁矿。货批仅在适用的乌干达矿产经销与出口许可下推进，并须提供买方可核验的产地与监管链文件。",
+    "每批货以书面报价成交：品位、数量、价格基准、交货，以及产地、许可与化验文件。合同载明的矿种对应乌干达矿产许可。",
   chinaNote:
-    "中国是钽精矿的主要进口市场之一。欢迎以简体中文询盘。价格、品位和交货以书面为准，不是网站报价。",
+    "中国是钽精矿的主要进口市场之一。欢迎以简体中文询价。品位、价格和交货以书面条款为准。",
   faqTitle: "常见问题",
   sections: [
     {
       id: "what-we-do",
-      title: "本窗口做什么",
-      body: "请发送公司、国家、产品形态、月采购量和目的地。有可核验货批时，Diamond Capital Africa 才会回复。书面条款写明物料、品位或化验基准、数量、价格基准和交货点。档案无法支持产地与许可核验，即无报价。",
+      title: "如何采购",
+      body: "请发送公司、国家、产品形态、月采购量和目的地。Diamond Capital Africa 以书面条款回复：物料、品位或化验基准、数量、价格基准和交货点。报价针对带有产地、许可和化验记录的货批。",
     },
     {
       id: "coltan-vs-tantalum",
-      title: "钶钽矿与钽不是同一种产品",
-      body: "钶钽铁矿是矿石。买方通常采购钽铌精矿，按含五氧化二钽（Ta₂O₅）计价，并同时报铌。钽金属、钽粉和加工材位于下游，一般由可通过负责任矿产保证流程（RMAP）审核的加工企业供应。请写明您实际采购的形态。索要“钶钽金条”或套用黄金公斤价，无法形成可执行规格。",
+      title: "精矿或金属",
+      body: "钶钽铁矿是矿石。大多数第一手买方采购钽铌精矿，按含五氧化二钽（Ta₂O₅）计价，并同时报铌。钽金属、钽粉和加工材位于下游，一般由可通过负责任矿产保证流程（RMAP）审核的加工企业供应。请写明您采购的形态和 Ta₂O₅ 区间，我们将按该规格报价。",
     },
     {
       id: "east-africa",
-      title: "东非为何出现在采购地图上",
-      body: "刚果民主共和国约占全球钽矿产量的一半，其后是卢旺达、尼日利亚和巴西。乌干达是该走廊上的持牌贸易辖区，《2022年矿业与矿产法》已纳入大湖地区国际会议（ICGLR）区域认证机制。正因如此，尽职调查是产品本身，不是附注。本站也不把乌干达当作无文件矿石的产地印章。",
+      title: "为何选择坎帕拉",
+      body: "刚果民主共和国约占全球钽矿产量的一半，其后是卢旺达、尼日利亚和巴西。乌干达是该走廊上的持牌贸易辖区，《2022年矿业与矿产法》已纳入大湖地区国际会议（ICGLR）区域认证机制。我们据此为买方准备可核验的货批：产地、许可与监管链。",
     },
     {
       id: "china",
       title: "面向中国采购商",
-      body: "中国是钽精矿的主要进口国之一。冶炼厂、钽电容器产业链和贸易公司可用简体中文询盘。请写明产品形态、如有则写明 Ta₂O₅ 区间、月采购量和目的港。FOB 坎帕拉或 CIF 中国在书面条款中约定。产地、许可和化验文件仍须经得起第三方核对。坎帕拉地址不能替代原产地，也不能直接作为中国海关原产声明。",
+      body: "中国是钽精矿的主要进口国之一。冶炼厂、钽电容器产业链和贸易公司可用简体中文合作。请写明产品形态、Ta₂O₅ 区间、月采购量和目的港。FOB 坎帕拉或 CIF 中国在书面条款中约定，产地、许可和化验文件一并提供给贵司合规团队。",
     },
     {
       id: "due-diligence",
-      title: "档案里必须有什么",
-      body: "完整的3TG档案应能识别供应商、有记录的矿山或洗矿点、运输环节和出口许可。经合组织附件二红旗——冲突融资、童工、强迫劳动、贿赂和伪造文件——即终止该货批。ICGLR 证书、监管链记录、以及与袋装或桶装标识一致的化验报告须随报价提供。证书照片不是档案。",
+      title: "随货文件",
+      body: "每份报价按经合组织3TG、ICGLR 和客户 RMAP 要求准备。档案载明供应商、有记录的矿山或洗矿点、运输环节和出口许可。ICGLR 证书、监管链记录、以及与袋装或桶装标识一致的化验报告随货提供。完整文件就是可成交的产品。",
     },
     {
-      id: "not-gold",
-      title: "这不是黄金业务",
-      body: "黄金按化验金条、FOB 坎帕拉或 CIF 迪拜、以及公开现货价交易。钽不是这样。精矿是工业货物，价格随 Ta₂O₅ 含量和合同走，不跟黄金行情。拟建的坎帕拉黄金精炼厂和化验室只做黄金，不处理钶钽矿。黄金储蓄和机构黄金网络不变。",
+      id: "pricing",
+      title: "如何报价",
+      body: "钽是工业货物，价格按含 Ta₂O₅ 和合同书面条款确定，交货方式写在同一份报价里。黄金是独立业务线。本窗口专做精矿与金属。",
     },
   ],
   faqs: [
     {
-      question: "Diamond Capital Africa 是否有钽现货出售？",
+      question: "如何向 Diamond Capital Africa 采购钽矿？",
       answer:
-        "没有。钽页面是询盘窗口，没有在线现货目录，也没有公布库存吨位。只有在产地、许可和化验文件能够支持书面报价时，才讨论货批。",
+        "请发送公司、国家、产品形态、月采购量和目的地。我们将出具书面报价：物料、品位、数量、价格基准和交货。条款以该书面文件为准。",
     },
     {
-      question: "钶钽矿和钽有什么区别？",
+      question: "可以采购精矿还是金属？",
       answer:
-        "钶钽铁矿是矿石，钽是从中提取的金属。大多数第一手买方采购按 Ta₂O₅ 计价的钽铌精矿。电容器和合金用户从下游加工企业采购金属或钽粉。",
+        "都可以。大多数第一手货批是按 Ta₂O₅ 计价的钽铌精矿。电容器和合金用户可询价金属或钽粉。请写明形态，以便按规格报价。",
     },
     {
-      question: "黄金经销许可是否足以出口钶钽矿？",
+      question: "货批附带哪些文件？",
       answer:
-        "不能。乌干达矿产经销和出口许可按矿种核发。Diamond Capital Africa 仅在许可载明钽或钶钽铁矿时才进行该矿种交易。买方应在乌干达矿业地籍系统核验许可，而不是只看网站。",
+        "产地记录、合同载明矿种的乌干达矿产许可、化验报告，以及符合经合组织3TG和 ICGLR 惯例的监管链。买方可随报价审阅档案。",
     },
     {
-      question: "拟建黄金精炼厂会处理钽吗？",
+      question: "中国买家可以用中文合作吗？",
       answer:
-        "不会。拟建坎帕拉设施是黄金精炼厂和化验室。钽加工是另一套装置，不属于该项目。",
+        "可以。请使用本简体中文页面，写明公司、国家、产品形态、月采购量和目的港。我们出具书面报价，并可约定 FOB 坎帕拉或 CIF 中国。",
     },
     {
-      question: "中国买家可以用中文询盘吗？",
+      question: "价格如何确定？",
       answer:
-        "可以。请使用本简体中文页面，写明公司、国家、产品形态、月采购量和目的地。商务条款仍以书面确认为准。黄金仍是主业。",
+        "按含 Ta₂O₅ 和合同书面报价。钽没有黄金那样的公开现货行情。运费和交货写在同一条款中。",
     },
     {
-      question: "第一次询盘应写什么？",
+      question: "第一次询价应写什么？",
       answer:
-        "公司名称、国家、产品形态（精矿、金属或其他）、月采购量、目的地，以及您可接受的产地或认证标准。第一封邮件不要附护照或银行票据。",
-    },
-    {
-      question: "这会改变黄金业务吗？",
-      answer:
-        "不会。经化验的黄金仍是主产品。黄金储蓄、黄金网络、金条规格和黄金行情不变。",
+        "公司名称、国家、产品形态、月采购量、目的地，以及您采购的 Ta₂O₅ 区间或认证标准。货批范围确定后再交换合规文件。",
     },
   ],
   links: [
@@ -269,13 +259,13 @@ export const tantalumZh = {
 } as const;
 
 export const tantalumFormZh = {
-  heroTitle: "钽矿询盘",
+  heroTitle: "钽矿询价",
   heroLede:
-    "请填写公司、国家、产品形态、月采购量和目的地。我们以书面回复。黄金业务请使用英文页面。",
+    "请填写公司、国家、产品形态、月采购量和目的地。我们将以书面报价回复。",
   getInTouch: "联系方式",
   headOffice: "总部",
   whatsapp: "WhatsApp",
-  whatsappCta: "用 WhatsApp 发送中文询盘",
+  whatsappCta: "用 WhatsApp 询价",
   chatWith: "联系",
   email: "邮箱",
   hours: "工作时间",
@@ -292,12 +282,12 @@ export const tantalumFormZh = {
   destination: "目的地",
   destinationPlaceholder: "目的港或交货地",
   message: "留言（可选）",
-  submit: "提交钽矿询盘",
+  submit: "提交询价",
   sending: "正在发送…",
-  successTitle: "询盘已收到",
+  successTitle: "询价已收到",
   successBody: "您的编号是",
   successNote: "我们将在一个工作日内回复。",
-  another: "再发一封询盘",
+  another: "再发一封询价",
   nameRequired: "请填写姓名",
   emailRequired: "请填写邮箱",
   emailInvalid: "请输入有效邮箱",
@@ -307,7 +297,7 @@ export const tantalumFormZh = {
   volumeRequired: "请填写月采购量",
   destinationRequired: "请填写目的地",
   networkError: "网络错误，请重试。",
-  noteTitle: "中文钽矿询盘",
+  noteTitle: "中文钽矿询价",
   noteBody:
-    "本表仅用于钽矿/钶钽铁矿询盘，不是现货下单。黄金采购请使用英文联系页。",
+    "填写规格后，我们将书面回复品位、数量、价格与交货。黄金采购请使用英文联系页。",
 } as const;
