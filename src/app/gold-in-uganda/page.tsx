@@ -181,6 +181,13 @@ export default function GoldInUgandaPage() {
             Uganda gold news
             <ArrowRight size={14} />
           </Link>
+          <Link
+            href="/tantalum"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-gold-dark transition hover:text-gold"
+          >
+            Tantalum & coltan
+            <ArrowRight size={14} />
+          </Link>
         </div>
       </div>
     </>

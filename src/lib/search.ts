@@ -1,3 +1,4 @@
+import { buyerGuides } from "@/data/buyer-education";
 import { services, operations, company } from "@/data/content";
 import type { SearchResult } from "@/types";
 
@@ -23,11 +24,18 @@ const staticPages: SearchResult[] = [
     category: "About",
   },
   {
-    title: "How to buy gold from Uganda and move it",
-    href: "/guides/buy-gold-export-and-transport",
+    title: "Tantalum and coltan",
+    href: "/tantalum",
     excerpt:
-      "For gold buyers and for freight, insurance, and secure-transport firms. FOB Kampala, CIF Dubai, and what the shipment file must contain.",
-    category: "Guides",
+      "Enquiry desk for responsible tantalum and coltan from Kampala. OECD-aligned 3TG due diligence. Not a standing stock catalogue. China buyers welcome.",
+    category: "Services",
+  },
+  {
+    title: "乌干达钽矿与钶钽铁矿询盘",
+    href: "/tantalum/zh",
+    excerpt:
+      "坎帕拉钽矿、钽铌精矿、钶钽铁矿中文询盘。需产地文件与3TG尽职调查。非现货库存。面向中国采购商。",
+    category: "Services",
   },
   {
     title: "Secure gold shipping",
@@ -138,7 +146,19 @@ export function buildSearchIndex(): SearchResult[] {
     category: "Operations",
   }));
 
-  return [...staticPages, ...serviceResults, ...operationResults];
+  const guideResults: SearchResult[] = buyerGuides.map((guide) => ({
+    title: guide.title,
+    href: `/guides/${guide.slug}`,
+    excerpt: guide.description,
+    category: "Guides",
+  }));
+
+  return [
+    ...staticPages,
+    ...serviceResults,
+    ...operationResults,
+    ...guideResults,
+  ];
 }
 
 export function searchContent(query: string): SearchResult[] {

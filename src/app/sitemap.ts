@@ -26,6 +26,8 @@ const staticRoutes: Route[] = [
     priority: 0.7,
   },
   { path: "/gold-in-uganda", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/tantalum", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-05" },
+  { path: "/tantalum/zh", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-05" },
   { path: "/gold-savings", changeFrequency: "monthly", priority: 0.9 },
   { path: "/network", changeFrequency: "monthly", priority: 0.7, lastModified: "2026-11-27" },
   { path: "/services", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-11-27" },
@@ -50,11 +52,20 @@ const toDate = (value: string) => new Date(value);
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const newsArticles = await getSitemapNewsEntries();
 
+  const tantalumHreflang = {
+    en: `${siteUrl}/tantalum`,
+    "zh-CN": `${siteUrl}/tantalum/zh`,
+    "x-default": `${siteUrl}/tantalum`,
+  };
+
   const staticEntries: MetadataRoute.Sitemap = staticRoutes.map((route) => ({
     url: `${siteUrl}${route.path}`,
     ...(route.lastModified ? { lastModified: toDate(route.lastModified) } : {}),
     changeFrequency: route.changeFrequency,
     priority: route.priority,
+    ...(route.path === "/tantalum" || route.path === "/tantalum/zh"
+      ? { alternates: { languages: tantalumHreflang } }
+      : {}),
   }));
 
   // New guides are included automatically. Use `updated` if you add that field.
@@ -66,7 +77,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: "monthly",
     priority:
       guide.slug === "gold-bullion-scams-africa" ||
-      guide.slug === "buy-gold-export-and-transport"
+      guide.slug === "buy-gold-export-and-transport" ||
+      guide.slug === "tantalum-coltan-uganda"
         ? 0.8
         : 0.7,
   }));

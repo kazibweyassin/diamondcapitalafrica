@@ -104,6 +104,7 @@ export const navItems = [
     children: [
       { label: "Corporate Profile", href: "/about" },
       { label: "About Gold", href: "/about-gold" },
+      { label: "Tantalum", href: "/tantalum" },
       { label: "Leadership", href: "/about#leadership" },
       { label: "Our Values", href: "/about#values" },
     ],
@@ -113,6 +114,7 @@ export const navItems = [
     href: "/services",
     children: [
       { label: "Buy gold", href: "/contact?subject=Buy%20Gold" },
+      { label: "Tantalum", href: "/tantalum" },
       { label: "How to Buy Gold", href: "/how-to-buy" },
       { label: "Secure gold shipping", href: "/services#shipping" },
       { label: "Export Services", href: "/services#export" },

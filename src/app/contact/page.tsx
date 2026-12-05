@@ -4,15 +4,24 @@ import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { company } from "@/data/content";
+import {
+  tantalumEnquirySubject,
+  tantalumFormZh,
+  tantalumProductOptions,
+  tantalumProductOptionsZh,
+  tantalumWhatsAppHref,
+  tantalumWhatsAppTextZh,
+} from "@/data/tantalum";
 import { MapPin, Phone, Mail, Clock, ArrowRight } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import TrustPrequalBlock from "@/components/TrustPrequalBlock";
 import { setContactFormSuccessFlag } from "@/lib/storage";
-import { useActiveWhatsAppUrl } from "@/lib/whatsapp";
+import { useActiveInquiryLine, useActiveWhatsAppUrl } from "@/lib/whatsapp";
 import RotatingPhones from "@/components/RotatingPhones";
 
 const subjects = [
   "Buy Gold",
+  tantalumEnquirySubject,
   "Export Services",
   "Gold export and transport",
   "Secure gold shipping",
@@ -27,6 +36,7 @@ const subjects = [
 
 const purchaseSubjects = new Set(["Buy Gold", "Export Services"]);
 const shippingSubjects = new Set(["Secure gold shipping"]);
+const tantalumSubjects = new Set([tantalumEnquirySubject]);
 
 const deliveryOptions = [
   "FOB Kampala",
@@ -40,14 +50,25 @@ const subjectAliases: Record<string, string> = {
   "Individual Gold Buying Question": "Buy Gold",
   "Verified Supplier Application": "Buy Gold",
   "Refining Services": "Other",
+  Tantalum: tantalumEnquirySubject,
+  Coltan: tantalumEnquirySubject,
+  "Tantalum / coltan": tantalumEnquirySubject,
+  钽: tantalumEnquirySubject,
+  钶钽矿: tantalumEnquirySubject,
+  钽矿询盘: tantalumEnquirySubject,
 };
 
-function ContactForm() {
+function ContactForm({ chinese }: { chinese: boolean }) {
   const searchParams = useSearchParams();
   const requested = searchParams.get("subject");
-  const defaultSubject =
-    (requested && subjectAliases[requested]) ||
-    (requested && subjects.includes(requested) ? requested : subjects[0]);
+  const defaultSubject = chinese
+    ? tantalumEnquirySubject
+    : (requested && subjectAliases[requested]) ||
+      (requested && subjects.includes(requested) ? requested : subjects[0]);
+  const productOptions = chinese
+    ? tantalumProductOptionsZh
+    : tantalumProductOptions;
+  const zh = chinese ? tantalumFormZh : null;
 
   const [submitted, setSubmitted] = useState(false);
   const [referenceId, setReferenceId] = useState("");
@@ -63,6 +84,8 @@ function ContactForm() {
     origin: "",
     destination: "",
     weight: "",
+    tantalumProduct: productOptions[0] as string,
+    tantalumVolume: "",
     subject: defaultSubject,
     message: "",
   });
@@ -71,18 +94,31 @@ function ContactForm() {
 
   function validate() {
     const next: Record<string, string> = {};
-    if (!form.name.trim()) next.name = "Name is required";
-    if (!form.email.trim()) next.email = "Email is required";
+    if (!form.name.trim()) next.name = zh?.nameRequired ?? "Name is required";
+    if (!form.email.trim()) next.email = zh?.emailRequired ?? "Email is required";
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) {
-      next.email = "Enter a valid email";
+      next.email = zh?.emailInvalid ?? "Enter a valid email";
     }
     const purchase = purchaseSubjects.has(form.subject);
     const shipping = shippingSubjects.has(form.subject);
+    const tantalum = tantalumSubjects.has(form.subject);
     if (purchase) {
       if (!form.company.trim()) next.company = "Company is required";
       if (!form.country.trim()) next.country = "Country is required";
       if (!form.monthlyKilos.trim()) next.monthlyKilos = "Monthly kilos are required";
       if (!form.delivery) next.delivery = "Delivery is required";
+    } else if (tantalum) {
+      if (!form.company.trim())
+        next.company = zh?.companyRequired ?? "Company is required";
+      if (!form.country.trim())
+        next.country = zh?.countryRequired ?? "Country is required";
+      if (!form.tantalumProduct)
+        next.tantalumProduct = zh?.productRequired ?? "Product form is required";
+      if (!form.tantalumVolume.trim())
+        next.tantalumVolume =
+          zh?.volumeRequired ?? "Monthly volume is required";
+      if (!form.destination.trim())
+        next.destination = zh?.destinationRequired ?? "Destination is required";
     } else if (shipping) {
       if (!form.company.trim()) next.company = "Company is required";
       if (!form.origin.trim()) next.origin = "Origin is required";
@@ -105,6 +141,7 @@ function ContactForm() {
     try {
       const purchase = purchaseSubjects.has(form.subject);
       const shipping = shippingSubjects.has(form.subject);
+      const tantalum = tantalumSubjects.has(form.subject);
       const details = purchase
         ? [
             `Company: ${form.company.trim()}`,
@@ -112,7 +149,16 @@ function ContactForm() {
             `Monthly volume: ${form.monthlyKilos.trim()}`,
             `Delivery: ${form.delivery}`,
           ]
-        : shipping
+        : tantalum
+          ? [
+              ...(chinese ? ["Language: zh-CN"] : []),
+              `Company: ${form.company.trim()}`,
+              `Country: ${form.country.trim()}`,
+              `Product: ${form.tantalumProduct}`,
+              `Monthly volume: ${form.tantalumVolume.trim()}`,
+              `Destination: ${form.destination.trim()}`,
+            ]
+          : shipping
           ? [
               `Company: ${form.company.trim()}`,
               `Origin: ${form.origin.trim()}`,
@@ -139,7 +185,7 @@ function ContactForm() {
       const json = await res.json();
 
       if (!json.success) {
-        setServerError(json.error ?? "Failed to submit enquiry");
+        setServerError(json.error ?? (zh?.networkError ?? "Failed to submit enquiry"));
         return;
       }
 
@@ -147,7 +193,7 @@ function ContactForm() {
       setContactFormSuccessFlag();
       setSubmitted(true);
     } catch {
-      setServerError("Network error. Please try again.");
+      setServerError(zh?.networkError ?? "Network error. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -157,12 +203,12 @@ function ContactForm() {
     return (
       <div className="rounded-lg border border-gold bg-section-alt p-8">
         <p className="text-lg font-semibold text-primary">
-          Thank you for your enquiry
+          {zh?.successTitle ?? "Thank you for your enquiry"}
         </p>
         <p className="mt-2 text-sm text-muted">
-          Your reference number is{" "}
-          <strong className="text-foreground">{referenceId}</strong>. Our team
-          has received your message and will respond within one business day.
+          {zh?.successBody ?? "Your reference number is"}{" "}
+          <strong className="text-foreground">{referenceId}</strong>
+          {zh ? `。${zh.successNote}` : ". Our team has received your message and will respond within one business day."}
         </p>
         <button
           type="button"
@@ -179,13 +225,15 @@ function ContactForm() {
               origin: "",
               destination: "",
               weight: "",
-              subject: subjects[0],
+              tantalumProduct: productOptions[0],
+              tantalumVolume: "",
+              subject: chinese ? tantalumEnquirySubject : subjects[0],
               message: "",
             });
           }}
           className="mt-6 text-sm font-semibold text-gold-dark transition hover:text-gold"
         >
-          Send another enquiry
+          {zh?.another ?? "Send another enquiry"}
         </button>
       </div>
     );
@@ -200,7 +248,7 @@ function ContactForm() {
       )}
       <div>
         <label htmlFor="name" className="mb-1 block text-sm font-medium">
-          Full Name
+          {zh?.name ?? "Full Name"}
         </label>
         <input
           id="name"
@@ -215,7 +263,7 @@ function ContactForm() {
       </div>
       <div>
         <label htmlFor="email" className="mb-1 block text-sm font-medium">
-          Email Address
+          {zh?.emailLabel ?? "Email Address"}
         </label>
         <input
           id="email"
@@ -230,7 +278,7 @@ function ContactForm() {
       </div>
       <div>
         <label htmlFor="phone" className="mb-1 block text-sm font-medium">
-          Phone Number
+          {zh?.phone ?? "Phone Number"}
         </label>
         <input
           id="phone"
@@ -308,6 +356,96 @@ function ContactForm() {
           </div>
         </>
       )}
+      {tantalumSubjects.has(form.subject) && (
+        <>
+          <div>
+            <label htmlFor="company" className="mb-1 block text-sm font-medium">
+              {zh?.company ?? "Company"}
+            </label>
+            <input
+              id="company"
+              type="text"
+              value={form.company}
+              onChange={(e) => setForm({ ...form, company: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.company && (
+              <p className="mt-1 text-xs text-red-500">{errors.company}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="country" className="mb-1 block text-sm font-medium">
+              {zh?.country ?? "Country"}
+            </label>
+            <input
+              id="country"
+              type="text"
+              value={form.country}
+              onChange={(e) => setForm({ ...form, country: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.country && (
+              <p className="mt-1 text-xs text-red-500">{errors.country}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="tantalumProduct" className="mb-1 block text-sm font-medium">
+              {zh?.product ?? "Product"}
+            </label>
+            <select
+              id="tantalumProduct"
+              value={form.tantalumProduct}
+              onChange={(e) =>
+                setForm({ ...form, tantalumProduct: e.target.value })
+              }
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            >
+              {productOptions.map((option) => (
+                <option key={option}>{option}</option>
+              ))}
+            </select>
+            {errors.tantalumProduct && (
+              <p className="mt-1 text-xs text-red-500">
+                {errors.tantalumProduct}
+              </p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="tantalumVolume" className="mb-1 block text-sm font-medium">
+              {zh?.volume ?? "Monthly volume"}
+            </label>
+            <input
+              id="tantalumVolume"
+              type="text"
+              placeholder={zh?.volumePlaceholder ?? "e.g. 5 tonnes concentrate"}
+              value={form.tantalumVolume}
+              onChange={(e) =>
+                setForm({ ...form, tantalumVolume: e.target.value })
+              }
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.tantalumVolume && (
+              <p className="mt-1 text-xs text-red-500">{errors.tantalumVolume}</p>
+            )}
+          </div>
+          <div>
+            <label htmlFor="destination" className="mb-1 block text-sm font-medium">
+              {zh?.destination ?? "Destination"}
+            </label>
+            <input
+              id="destination"
+              type="text"
+              placeholder={zh?.destinationPlaceholder ?? "Where the lot needs to go"}
+              value={form.destination}
+              onChange={(e) => setForm({ ...form, destination: e.target.value })}
+              className="w-full rounded border border-border px-4 py-3 text-sm outline-none transition focus:border-gold focus:ring-1 focus:ring-gold"
+            />
+            {errors.destination && (
+              <p className="mt-1 text-xs text-red-500">{errors.destination}</p>
+            )}
+          </div>
+        </>
+      )}
       {shippingSubjects.has(form.subject) && (
         <>
           <div>
@@ -375,6 +513,7 @@ function ContactForm() {
           </div>
         </>
       )}
+      {!chinese && (
       <div>
         <label htmlFor="subject" className="mb-1 block text-sm font-medium">
           Subject
@@ -390,12 +529,17 @@ function ContactForm() {
           ))}
         </select>
       </div>
+      )}
       <div>
         <label htmlFor="message" className="mb-1 block text-sm font-medium">
-          Message
-          {purchaseSubjects.has(form.subject) || shippingSubjects.has(form.subject)
-            ? " (optional)"
-            : ""}
+          {zh?.message ??
+            `Message${
+              purchaseSubjects.has(form.subject) ||
+              shippingSubjects.has(form.subject) ||
+              tantalumSubjects.has(form.subject)
+                ? " (optional)"
+                : ""
+            }`}
         </label>
         <textarea
           id="message"
@@ -414,31 +558,47 @@ function ContactForm() {
         className="w-full rounded bg-gold px-6 py-3 text-sm font-semibold text-primary transition hover:bg-gold-light disabled:opacity-60"
       >
         {submitting
-          ? "Sending..."
+          ? zh?.sending ?? "Sending..."
           : purchaseSubjects.has(form.subject)
             ? "Request an offer"
-            : shippingSubjects.has(form.subject)
-              ? "Request a shipping quote"
-              : "Send Enquiry"}
+            : tantalumSubjects.has(form.subject)
+              ? zh?.submit ?? "Send tantalum enquiry"
+              : shippingSubjects.has(form.subject)
+                ? "Request a shipping quote"
+                : "Send Enquiry"}
       </button>
     </form>
   );
 }
 
-export default function ContactPage() {
-  const whatsappUrl = useActiveWhatsAppUrl();
+function ContactContent() {
+  const searchParams = useSearchParams();
+  const lang = searchParams.get("lang");
+  const subject = searchParams.get("subject");
+  const chinese =
+    lang === "zh" ||
+    lang === "zh-CN" ||
+    subject === "钽" ||
+    subject === "钶钽矿" ||
+    subject === "钽矿询盘";
+  const zh = chinese ? tantalumFormZh : null;
+  const defaultWhatsApp = useActiveWhatsAppUrl();
+  const { active } = useActiveInquiryLine();
+  const whatsappUrl = chinese
+    ? tantalumWhatsAppHref(active.tel, tantalumWhatsAppTextZh)
+    : defaultWhatsApp;
 
   return (
-    <>
+    <div lang={chinese ? "zh-CN" : undefined}>
       <section className="relative h-64 bg-primary md:h-80">
         <div className="absolute inset-0 bg-gradient-to-r from-primary to-primary-dark" />
         <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 lg:px-8">
           <h1 className="text-3xl font-bold text-white md:text-4xl">
-            Contact Us
+            {zh?.heroTitle ?? "Contact Us"}
           </h1>
           <p className="mt-2 max-w-xl text-white/80">
-            Buy assay-verified gold. Send your company, country, monthly kilos,
-            and delivery. We reply with a written offer.
+            {zh?.heroLede ??
+              "Buy assay-verified gold. Send your company, country, monthly kilos, and delivery. We reply with a written offer."}
           </p>
         </div>
       </section>
@@ -447,13 +607,13 @@ export default function ContactPage() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <h2 className="mb-6 text-2xl font-bold text-primary">
-              Get in touch
+              {zh?.getInTouch ?? "Get in touch"}
             </h2>
             <div className="space-y-6">
               <div className="flex items-start gap-4">
                 <MapPin size={20} className="mt-1 shrink-0 text-gold" />
                 <div>
-                  <p className="font-semibold">Head Office</p>
+                  <p className="font-semibold">{zh?.headOffice ?? "Head Office"}</p>
                   <p className="text-sm text-muted">{company.address}</p>
                 </div>
               </div>
@@ -464,14 +624,14 @@ export default function ContactPage() {
               <div className="flex items-start gap-4">
                 <WhatsAppIcon className="mt-1 size-5 shrink-0 text-[#25D366]" />
                 <div>
-                  <p className="font-semibold">WhatsApp</p>
+                  <p className="font-semibold">{zh?.whatsapp ?? "WhatsApp"}</p>
                   <a
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm text-muted transition hover:text-gold"
                   >
-                    Chat with {company.contactName}
+                    {zh ? `${zh.chatWith} ${company.contactName}` : `Chat with ${company.contactName}`}
                   </a>
                 </div>
               </div>
@@ -482,12 +642,12 @@ export default function ContactPage() {
                 className="inline-flex w-full items-center justify-center gap-2 rounded bg-[#25D366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#20bd5a] sm:w-auto"
               >
                 <WhatsAppIcon className="size-5" />
-                Message on WhatsApp
+                {zh?.whatsappCta ?? "Message on WhatsApp"}
               </a>
               <div className="flex items-start gap-4">
                 <Mail size={20} className="mt-1 shrink-0 text-gold" />
                 <div>
-                  <p className="font-semibold">Email</p>
+                  <p className="font-semibold">{zh?.email ?? "Email"}</p>
                   <a
                     href={`mailto:${company.email}`}
                     className="text-sm text-muted transition hover:text-gold"
@@ -499,23 +659,34 @@ export default function ContactPage() {
               <div className="flex items-start gap-4">
                 <Clock size={20} className="mt-1 shrink-0 text-gold" />
                 <div>
-                  <p className="font-semibold">Business Hours</p>
+                  <p className="font-semibold">{zh?.hours ?? "Business Hours"}</p>
                   <p className="text-sm text-muted">
-                    Mon-Fri: 8:00 AM-6:00 PM EAT
+                    {zh?.weekdays ?? "Mon-Fri: 8:00 AM-6:00 PM EAT"}
                   </p>
                   <p className="text-sm text-muted">
-                    Sat: 9:00 AM-1:00 PM EAT
+                    {zh?.saturday ?? "Sat: 9:00 AM-1:00 PM EAT"}
                   </p>
                 </div>
               </div>
             </div>
           </div>
 
-          <Suspense fallback={<p className="text-sm text-muted">Loading form...</p>}>
-            <ContactForm />
-          </Suspense>
+          <ContactForm chinese={chinese} />
         </div>
 
+        {chinese ? (
+          <section className="mt-16 border-t border-border pt-12">
+            <h2 className="text-2xl font-bold text-primary">{zh?.noteTitle}</h2>
+            <p className="mt-2 max-w-2xl text-sm text-muted">{zh?.noteBody}</p>
+            <Link
+              href="/tantalum/zh"
+              className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-gold-dark transition hover:text-gold"
+            >
+              返回中文钽矿页
+              <ArrowRight size={14} />
+            </Link>
+          </section>
+        ) : (
         <section className="mt-16 border-t border-border pt-12">
           <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -544,7 +715,16 @@ export default function ContactPage() {
           </div>
           <TrustPrequalBlock compact showProcedureLink={false} />
         </section>
+        )}
       </div>
-    </>
+    </div>
+  );
+}
+
+export default function ContactPage() {
+  return (
+    <Suspense fallback={<p className="px-4 py-16 text-sm text-muted">Loading form...</p>}>
+      <ContactContent />
+    </Suspense>
   );
 }

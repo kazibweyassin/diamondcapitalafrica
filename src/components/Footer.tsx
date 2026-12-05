@@ -126,6 +126,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/tantalum"
+                  className="text-sm text-white/70 transition hover:text-gold"
+                >
+                  Tantalum & Coltan
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/how-to-buy"
                   className="text-sm text-white/70 transition hover:text-gold"
                 >

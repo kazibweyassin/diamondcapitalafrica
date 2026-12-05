@@ -3,6 +3,13 @@ import { buyerProcedureSteps } from "@/data/buyer-education";
 import { company, companyFacts, services, socialLinks } from "@/data/content";
 import type { FaqItem } from "@/data/faqs";
 import { investmentFaqs, investmentPageMeta } from "@/data/investment";
+import {
+  tantalumEnquiryPath,
+  tantalumEnquiryPathZh,
+  tantalumFaqs,
+  tantalumZh,
+  tantalumZhPath,
+} from "@/data/tantalum";
 
 const PRODUCTION_SITE_URL = "https://www.diamondcapitalafrica.com";
 
@@ -70,6 +77,8 @@ interface PageMetadataOptions {
   publishedTime?: string;
   keywords?: string[];
   robots?: Metadata["robots"];
+  locale?: string;
+  languages?: Record<string, string>;
 }
 
 export function pageMetadata({
@@ -81,23 +90,36 @@ export function pageMetadata({
   publishedTime,
   keywords,
   robots,
+  locale,
+  languages,
 }: PageMetadataOptions): Metadata {
   const url = absoluteUrl(path);
   const imageUrl = absoluteUrl(image);
   const fullTitle = `${title} | ${company.name}`;
   const isBrandedOg = image === defaultOgImage;
+  const languageUrls = languages
+    ? Object.fromEntries(
+        Object.entries(languages).map(([code, langPath]) => [
+          code,
+          absoluteUrl(langPath),
+        ]),
+      )
+    : undefined;
 
   return {
     title,
     description,
     keywords: keywords ?? [...siteKeywords],
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      ...(languageUrls ? { languages: languageUrls } : {}),
+    },
     openGraph: {
       title: fullTitle,
       description,
       url,
       siteName: company.name,
-      locale: "en_UG",
+      locale: locale ?? "en_UG",
       type,
       images: [
         {
@@ -148,7 +170,7 @@ export function organizationJsonLd() {
       telephone: company.phoneTel,
       contactType: "customer service",
       email: company.email,
-      availableLanguage: ["English"],
+      availableLanguage: ["English", "Chinese"],
       areaServed: ["UG", "CD", "Africa"],
     },
     areaServed: [
@@ -168,6 +190,11 @@ export function organizationJsonLd() {
       "Responsible gold sourcing",
       "Physical gold savings",
       "Gold refining",
+      "Tantalum",
+      "Coltan",
+      "Responsible 3TG mineral sourcing",
+      "钽",
+      "钶钽铁矿",
     ],
     sameAs: socialLinks.map((link) => link.href),
   };
@@ -449,6 +476,113 @@ export function investmentOpportunityJsonLd() {
         "@type": "FAQPage",
         "@id": `${pageUrl}#faq`,
         mainEntity: investmentFaqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: faq.answer,
+          },
+        })),
+      },
+    ],
+  };
+}
+
+/** Structured data for the public tantalum enquiry page. Enquiry desk, not inventory. */
+export function tantalumJsonLd(lang: "en" | "zh" = "en") {
+  const zh = lang === "zh";
+  const pagePath = zh ? tantalumZhPath : "/tantalum";
+  const pageUrl = absoluteUrl(pagePath);
+  const enUrl = absoluteUrl("/tantalum");
+  const zhUrl = absoluteUrl(tantalumZhPath);
+  const guideUrl = absoluteUrl("/guides/tantalum-coltan-uganda");
+  const faqs = zh ? tantalumZh.faqs : tantalumFaqs;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: zh
+          ? `坎帕拉钽矿与钶钽铁矿询盘 | ${company.name}`
+          : `Tantalum and coltan from Kampala | ${company.name}`,
+        description: zh
+          ? "钽矿与钶钽铁矿询盘窗口。需产地文件与3TG尽职调查。非现货库存。黄金仍是主业。"
+          : "Enquiry desk for responsible tantalum and coltan. OECD-aligned 3TG due diligence. Not a standing stock catalogue. Gold remains the principal product.",
+        isPartOf: { "@id": `${siteUrl}/#website` },
+        inLanguage: zh ? "zh-CN" : "en-UG",
+        about: [
+          { "@type": "Thing", name: "Tantalum" },
+          { "@type": "Thing", name: "Coltan" },
+          { "@type": "Thing", name: zh ? "钽" : "3TG conflict minerals due diligence" },
+          { "@type": "Thing", name: zh ? "钶钽铁矿" : "China tantalum import" },
+        ],
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: zh ? "首页" : "Home",
+            item: siteUrl,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: zh ? "钽矿与钶钽铁矿" : "Tantalum and coltan",
+            item: enUrl,
+          },
+          ...(zh
+            ? [
+                {
+                  "@type": "ListItem",
+                  position: 3,
+                  name: "中文",
+                  item: zhUrl,
+                },
+              ]
+            : []),
+        ],
+      },
+      {
+        "@type": "Service",
+        "@id": `${pageUrl}#service`,
+        name: zh ? "钽矿与钶钽铁矿询盘" : "Tantalum and coltan enquiries",
+        serviceType: zh
+          ? "负责任钽矿与钶钽铁矿询盘窗口"
+          : "Responsible tantalum and coltan enquiry desk",
+        description: zh
+          ? "从坎帕拉提交有产地文件的钽铌精矿或钽金属询盘。档案无法核验即无报价。非现货库存。"
+          : "Written enquiries for documented coltan concentrate or tantalum metal from Kampala. A lot is discussed only when origin, licence and assay records can support an offer. Not standing inventory.",
+        url: pageUrl,
+        inLanguage: zh ? "zh-CN" : "en-UG",
+        provider: {
+          "@type": "Organization",
+          name: company.name,
+          url: siteUrl,
+        },
+        areaServed: ["Uganda", "East Africa", "Central Africa", "China"],
+        termsOfService: pageUrl,
+        potentialAction: {
+          "@type": "CommunicateAction",
+          name: zh ? "提交钽矿询盘" : "Send a tantalum enquiry",
+          target: absoluteUrl(zh ? tantalumEnquiryPathZh : tantalumEnquiryPath),
+        },
+        subjectOf: {
+          "@type": "Article",
+          name: "How to buy tantalum and coltan from Uganda",
+          url: guideUrl,
+        },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
+        inLanguage: zh ? "zh-CN" : "en-UG",
+        mainEntity: faqs.map((faq) => ({
           "@type": "Question",
           name: faq.question,
           acceptedAnswer: {

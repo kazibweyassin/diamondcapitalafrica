@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Buyer Guides | Gold Export & Scam Awareness",
   description:
-    "Practical guides from Diamond Capital Africa for gold buyers and for freight, insurance, and secure-transport firms: how to buy from Kampala, FOB versus CIF, export documents, assay, and scam warning signs.",
+    "Practical guides from Diamond Capital Africa for gold buyers, tantalum and coltan buyers, and freight, insurance, and secure-transport firms: how to buy from Kampala, FOB versus CIF, 3TG due diligence, export documents, assay, and scam warning signs.",
   path: "/guides",
   keywords: [
     "gold buyer guides",
@@ -24,6 +24,9 @@ export const metadata = pageMetadata({
     "gold assay explained",
     "FOB Kampala CIF Dubai",
     "fake gold bars",
+    "buy tantalum Uganda",
+    "coltan export Uganda",
+    "tantalum buyer guide",
   ],
 });
 

@@ -950,6 +950,130 @@ export const buyerGuides: BuyerGuide[] = [
       href: "/contact?subject=Individual%20Gold%20Buying%20Question",
     },
   },
+  {
+    slug: "tantalum-coltan-uganda",
+    title: "How to buy tantalum and coltan from Uganda",
+    description:
+      "What processors and trading houses should demand before taking Great Lakes tantalum or coltan: coltan versus metal, Ta₂O₅ grade, OECD 3TG due diligence, ICGLR certificates, and how to enquire from Kampala without treating undocumented ore as a stock list.",
+    date: "2026-12-05",
+    keywords: [
+      "buy tantalum Uganda",
+      "coltan export Uganda",
+      "tantalum concentrate East Africa",
+      "conflict free tantalum",
+      "3TG minerals Uganda",
+      "ICGLR tantalum certification",
+      "responsible coltan sourcing",
+      "tantalum buyer due diligence",
+      "coltan Kampala",
+      "Great Lakes tantalum",
+    ],
+    sections: [
+      {
+        heading: "Who should read this",
+        paragraphs: [
+          "This guide is for processors, trading houses, capacitor and alloy buyers, and compliance teams that need documented tantalum or coltan from East Africa. It is also for a buyer who has been offered “Ugandan coltan” by email and needs a way to test whether the file is real.",
+          "Diamond Capital Africa’s principal product is assay-verified gold. Tantalum is a separate enquiry desk. There is no standing online catalogue, no published tonne figure, and no gold-style spot ticker for this metal. If you want gold bars, use the gold buying pages. If you are offering undocumented ore for sale, this page is not the intake.",
+        ],
+      },
+      {
+        heading: "Coltan, tantalum, and what buyers actually purchase",
+        paragraphs: [
+          "Coltan is the trade name for columbite-tantalite ore. Tantalum is the metal recovered from it. Niobium sits in the same mineral and is reported with the tantalum. Most first-step commercial lots are tantalite concentrate. The commercial quantity is contained tantalum pentoxide, written as Ta₂O₅, not a kilo price copied from the gold market.",
+          "Downstream users — capacitor manufacturers, superalloy mills, medical and chemical equipment makers — take tantalum metal, powder, wire or mill products from a processor that can pass a Responsible Minerals Assurance Process (RMAP) audit. Name the form you take. A request for “coltan bars”, “99.99% tantalum bricks”, or a CIF discount against an unpublished stock list is not a specification a serious desk can quote.",
+        ],
+      },
+      {
+        heading: "Why the Great Lakes region is the market",
+        paragraphs: [
+          "The Democratic Republic of the Congo accounts for about half of world mine output of tantalum. Rwanda, Nigeria and Brazil follow. The ore is used in electronics because tantalum capacitors are small, stable and heat-tolerant. That industrial demand is why undocumented coltan from conflict-affected areas keeps attracting buyers who skip the file.",
+          "Uganda is a licensed trading jurisdiction on that corridor. The Mining and Minerals Act 2022 incorporates the International Conference on the Great Lakes Region (ICGLR) Regional Certification Mechanism, which Uganda launched in 2023. Geography does not make every lot legitimate. A Kampala or Kasese address is not an origin. The origin is the mine or washing site named on the documents, if those documents survive independent checks.",
+        ],
+      },
+      {
+        heading: "What Diamond Capital Africa will and will not do",
+        paragraphs: [
+          "The Kampala desk will discuss a documented lot when the buyer names a company, a country, a product form, a monthly volume and a destination. The written terms, when they exist, name the material, the grade or assay basis, the quantity, the price basis and the delivery point. Settlement expectations are set in that writing, not in a later chat message.",
+          "A gold dealer licence does not automatically cover coltan. Uganda mineral dealer and export permits are specific to the mineral. Diamond Capital Africa will only transact tantalum or coltan under the permits that name that mineral. Buyers should confirm licence details on the Uganda Mining Cadastre rather than rely on a website.",
+          "The proposed gold refinery and assay laboratory are gold projects. They do not process coltan. Gold Savings, the institutional gold network, bar formats and the gold market ticker are unchanged. Do not read this guide as a claim that those gold products now include tantalum.",
+        ],
+        cta: {
+          label: "Send a tantalum enquiry",
+          href: "/contact?subject=Tantalum%20/%20coltan",
+        },
+      },
+      {
+        heading: "Due diligence that has to be on the file",
+        paragraphs: [
+          "Tin, tantalum, tungsten and gold are the 3TG minerals covered by the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas. The same family of rules sits behind the EU conflict-minerals regulation and customer RMAP programmes. For tantalum, the file is the product.",
+          "A workable file identifies the supplier, beneficial owners, the mine or washing site where records exist, the transport legs, and the export permits. ICGLR certificates, bag or drum identifiers, and an assay that matches those identifiers belong with the offer. OECD Annex II red flags — conflict finance, child labour, forced labour, bribery, and fraudulent documentation — stop the lot. A photograph of a certificate, a warehouse video, or a claim that the material is “already in Kampala” is not the file.",
+          "Great Lakes coltan is high-risk precisely because undocumented ore is mixed into formal exports. Treating Uganda, Rwanda or the DRC as a rubber stamp is how those lots move. A buyer who cannot say which origin and certification standard they will accept is not ready to take a quote.",
+        ],
+      },
+      {
+        heading: "How an enquiry works",
+        paragraphs: [
+          "The sequence is short. You enquire. Diamond Capital Africa says whether a documented lot can be discussed. You complete KYC suited to the size of the order and the destination market. If the records support it, both sides receive written terms. Assay, packing list and export papers travel with that lot. If the records do not support it, there is no offer.",
+          "The contract is with Diamond Capital Africa, Plot 42, Nakasero Road, Kampala. The commercial contact is Tim. Payment instructions belong to that company and are confirmed in the contract, not in a WhatsApp message from a new number.",
+        ],
+      },
+      {
+        heading: "Offers that should stop the conversation",
+        paragraphs: [
+          "Pause if someone quotes tantalum like gold: a kilo price, CIF free, “already loaded”, or a discount that absorbs freight, tax and security. Concentrate is industrial cargo. Grade, moisture, packing and contained Ta₂O₅ decide value. Those items appear in the terms. They are not absorbed so the lot can look cheap.",
+          "Pause if the seller cannot name the mineral permit, the origin, or the assay method. Pause if they ask for a travel ticket, a registration fee, or a release charge to a personal account. Pause if bank details change in chat after the contract was signed. Pause if they offer to swap a DRC origin for a Ugandan certificate without a paper trail that survives a third-party check.",
+        ],
+      },
+      {
+        heading: "What to send in the first message",
+        paragraphs: [
+          "Company name, country, product form (coltan concentrate, tantalum metal or powder, or other), monthly volume, destination, and the origin or certification standard you can accept. Add the Ta₂O₅ range you buy if you have one. Leave passport copies, proof-of-funds files and bank instruments out of the first email. Those come after the lot is scoped.",
+          "If you already hold concentrate and need it moved, say so in the message and name the origin, the current location and the destination. Shipping a 3TG lot is a separate instruction from buying one, and it still needs the same origin file.",
+        ],
+      },
+    ],
+    resources: [
+      {
+        label: "OECD Due Diligence Guidance for Responsible Mineral Supply Chains",
+        href: "https://www.oecd.org/en/publications/2016/04/oecd-due-diligence-guidance-for-responsible-supply-chains-of-minerals-from-conflict-affected-and-high-risk-areas_g1g65996.html",
+      },
+      {
+        label: "Uganda Mining Cadastre: active mineral dealer and refining licences",
+        href: "https://dgsmportal.minerals.go.ug/site/CustomHtml.aspx?PageID=52f595a4-c713-4809-9e33-89e0a2ac6ea5",
+      },
+      {
+        label: "ICGLR Regional Certification Mechanism",
+        href: "https://www.icglr.org/",
+      },
+      {
+        label: "Responsible Minerals Initiative: RMAP",
+        href: "https://www.responsiblemineralsinitiative.org/responsible-minerals-assurance-process/",
+      },
+    ],
+    ctaNote:
+      "Tantalum is an enquiry desk, not a stock list. Gold remains Diamond Capital Africa’s principal product. A lot is discussed only when origin, licence and assay records can support written terms.",
+    cta: {
+      label: "Enquire about tantalum",
+      href: "/contact?subject=Tantalum%20/%20coltan",
+    },
+    secondaryCtas: [
+      {
+        label: "Tantalum enquiry desk",
+        href: "/tantalum",
+        note: "Status, due diligence expectations, and what this desk will not claim.",
+      },
+      {
+        label: "中文询盘（中国采购商）",
+        href: "/tantalum/zh",
+        note: "Simplified Chinese page for processors and trading houses in China.",
+      },
+      {
+        label: "Buy gold",
+        href: "/contact?subject=Buy%20Gold",
+        note: "Assay-verified fine gold remains the principal product. FOB Kampala or CIF Dubai.",
+      },
+    ],
+  },
 ];
 
 export function getBuyerGuide(slug: string): BuyerGuide | undefined {
